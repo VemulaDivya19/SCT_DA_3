@@ -1,0 +1,1471 @@
+Employee_ID,Age,Age_Group,Gender,Region,Department,Job_Role,Education_Level,Monthly_Income,Years_At_Company,OverTime,Job_Satisfaction,Work_Life_Balance,Distance_From_Home_km,Attrition,Attrition_Flag,Primary_Attrition_Reason
+EMP-1001,41,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,High School,13297,3,No,1,3,1,No,0,Active Employee
+EMP-1002,31,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,3318,2,No,1,3,5,No,0,Active Employee
+EMP-1003,36,36-45 (Mid-Senior),Female,North America,Sales,Manager,Bachelor,9043,3,Yes,4,3,5,Yes,1,Low Compensation / Pay
+EMP-1004,32,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Associate,8926,7,No,3,3,2,No,0,Active Employee
+EMP-1005,38,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Bachelor,9261,4,No,4,3,7,No,0,Active Employee
+EMP-1006,39,36-45 (Mid-Senior),Male,Europe,Human Resources,Manager,Doctorate,8032,9,Yes,1,3,12,No,0,Active Employee
+EMP-1007,42,36-45 (Mid-Senior),Female,Latin America,Sales,Sales Executive,Bachelor,7512,0,No,3,3,9,No,0,Active Employee
+EMP-1008,45,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,11241,4,No,3,1,2,Yes,1,Overtime & Burnout
+EMP-1009,32,26-35 (Mid-Early),Female,Latin America,Research & Development,Healthcare Representative,Associate,2100,0,No,1,4,15,No,0,Active Employee
+EMP-1010,30,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Master,5688,2,No,1,3,4,Yes,1,Lack of Career Growth
+EMP-1011,41,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,8252,7,No,4,4,3,No,0,Active Employee
+EMP-1012,33,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Scientist,Bachelor,8596,7,No,3,3,9,No,0,Active Employee
+EMP-1013,49,46-55 (Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,2100,0,No,2,2,1,No,0,Active Employee
+EMP-1014,32,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Master,12155,3,No,4,3,12,No,0,Active Employee
+EMP-1015,46,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,9061,1,Yes,4,4,10,No,0,Active Employee
+EMP-1016,45,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,9047,10,No,3,3,26,No,0,Active Employee
+EMP-1017,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,High School,7833,4,Yes,2,3,12,Yes,1,Lack of Career Growth
+EMP-1018,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,12613,7,No,2,3,8,No,0,Active Employee
+EMP-1019,35,26-35 (Mid-Early),Female,Latin America,Research & Development,Healthcare Representative,Master,13809,12,No,3,3,4,No,0,Active Employee
+EMP-1020,26,26-35 (Mid-Early),Male,Latin America,Research & Development,Laboratory Technician,Associate,13036,2,No,1,3,8,No,0,Active Employee
+EMP-1021,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,12262,6,No,4,3,4,No,0,Active Employee
+EMP-1022,20,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,High School,8000,0,No,2,2,7,No,0,Active Employee
+EMP-1023,33,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,8339,0,Yes,4,3,1,No,0,Active Employee
+EMP-1024,41,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Associate,10486,1,Yes,3,3,10,No,0,Active Employee
+EMP-1025,51,46-55 (Senior),Male,Asia-Pacific,Human Resources,Human Resources,Bachelor,4905,1,Yes,2,2,1,Yes,1,Poor Work-Life Balance
+EMP-1026,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,11106,0,No,4,2,1,No,0,Active Employee
+EMP-1027,42,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Master,9222,6,No,3,3,2,No,0,Active Employee
+EMP-1028,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Associate,10033,3,Yes,3,3,10,Yes,1,Overtime & Burnout
+EMP-1029,40,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Master,6389,8,No,2,2,13,No,0,Active Employee
+EMP-1030,41,36-45 (Mid-Senior),Female,North America,Human Resources,Manager,Bachelor,2100,1,No,4,2,5,No,0,Active Employee
+EMP-1031,34,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,10086,0,No,4,4,8,No,0,Active Employee
+EMP-1032,24,18-25 (Early Career),Female,Europe,Research & Development,Manufacturing Director,Master,7631,0,No,4,4,1,No,0,Active Employee
+EMP-1033,40,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,High School,4132,0,No,1,3,12,Yes,1,Low Compensation / Pay
+EMP-1034,34,26-35 (Mid-Early),Female,Asia-Pacific,Human Resources,Manager,Bachelor,9125,2,No,3,3,11,No,0,Active Employee
+EMP-1035,49,46-55 (Senior),Female,North America,Research & Development,Manufacturing Director,Master,2307,11,No,3,2,5,No,0,Active Employee
+EMP-1036,37,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,High School,12380,5,No,3,3,11,No,0,Active Employee
+EMP-1037,56,56+ (Veteran),Male,Latin America,Research & Development,Manufacturing Director,Associate,4505,4,No,3,2,29,No,0,Active Employee
+EMP-1038,52,46-55 (Senior),Male,North America,Sales,Sales Executive,Associate,2100,0,No,3,3,23,Yes,1,Lack of Career Growth
+EMP-1039,47,46-55 (Senior),Female,North America,Research & Development,Research Director,Associate,6279,5,No,4,3,17,No,0,Active Employee
+EMP-1040,38,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Master,9715,15,No,4,3,5,No,0,Active Employee
+EMP-1041,24,18-25 (Early Career),Female,Latin America,Research & Development,Research Scientist,Bachelor,9449,2,Yes,3,3,14,No,0,Active Employee
+EMP-1042,31,26-35 (Mid-Early),Male,Latin America,Sales,Sales Representative,Master,19264,6,No,4,3,29,No,0,Active Employee
+EMP-1043,40,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,14418,2,No,4,3,6,No,0,Active Employee
+EMP-1044,19,18-25 (Early Career),Female,Latin America,Sales,Sales Executive,Associate,6125,0,Yes,1,2,2,No,0,Active Employee
+EMP-1045,55,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Associate,5158,0,Yes,2,2,1,Yes,1,Overtime & Burnout
+EMP-1046,26,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,4076,7,No,1,3,1,No,0,Active Employee
+EMP-1047,32,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,2100,2,No,4,1,3,No,0,Active Employee
+EMP-1048,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Master,2100,1,No,4,2,7,Yes,1,Low Compensation / Pay
+EMP-1049,29,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,9286,8,No,1,2,5,No,0,Active Employee
+EMP-1050,24,18-25 (Early Career),Male,Latin America,Research & Development,Manufacturing Director,Associate,9214,1,Yes,1,2,2,No,0,Active Employee
+EMP-1051,38,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,High School,17313,20,No,4,3,12,No,0,Active Employee
+EMP-1052,31,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Bachelor,2641,1,Yes,3,2,8,Yes,1,Overtime & Burnout
+EMP-1053,55,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Associate,2100,7,Yes,1,1,2,Yes,1,Overtime & Burnout
+EMP-1054,40,36-45 (Mid-Senior),Female,Latin America,Sales,Manager,Associate,3963,0,No,3,3,2,No,0,Active Employee
+EMP-1055,41,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,15396,13,No,4,3,5,No,0,Active Employee
+EMP-1056,34,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,12057,6,Yes,4,3,4,Yes,1,Poor Work-Life Balance
+EMP-1057,44,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Associate,11091,1,No,3,3,1,No,0,Active Employee
+EMP-1058,48,46-55 (Senior),Male,North America,Research & Development,Research Director,Associate,7432,8,No,3,3,8,No,0,Active Employee
+EMP-1059,26,26-35 (Mid-Early),Male,Latin America,Research & Development,Manufacturing Director,Associate,5742,6,No,1,2,3,No,0,Active Employee
+EMP-1060,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Associate,9190,5,No,3,3,25,No,0,Active Employee
+EMP-1061,59,56+ (Veteran),Male,Latin America,Research & Development,Research Director,High School,9400,2,No,1,3,5,No,0,Active Employee
+EMP-1062,44,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,High School,11588,15,Yes,3,2,1,No,0,Active Employee
+EMP-1063,34,26-35 (Mid-Early),Male,Europe,Sales,Manager,Doctorate,3252,4,No,1,3,3,No,0,Active Employee
+EMP-1064,46,46-55 (Senior),Male,Europe,Research & Development,Research Director,Associate,7642,8,No,3,3,7,No,0,Active Employee
+EMP-1065,29,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,13870,10,No,4,3,5,No,0,Active Employee
+EMP-1066,21,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Master,11793,3,No,4,4,9,No,0,Active Employee
+EMP-1067,31,26-35 (Mid-Early),Female,Asia-Pacific,Human Resources,Manager,High School,2563,0,Yes,1,2,8,Yes,1,Poor Work-Life Balance
+EMP-1068,48,46-55 (Senior),Male,North America,Sales,Manager,Bachelor,2100,3,No,3,3,27,No,0,Active Employee
+EMP-1069,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,9301,4,No,4,3,3,No,0,Active Employee
+EMP-1070,32,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Master,3231,0,No,2,3,10,No,0,Active Employee
+EMP-1071,28,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,4779,6,No,3,3,5,No,0,Active Employee
+EMP-1072,33,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,8383,3,No,2,3,4,No,0,Active Employee
+EMP-1073,39,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,Master,3477,12,No,1,3,6,No,0,Active Employee
+EMP-1074,31,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Master,17612,10,No,2,3,5,Yes,1,Manager / Team Conflict
+EMP-1075,29,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Master,8788,6,No,4,3,29,No,0,Active Employee
+EMP-1076,40,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Bachelor,12972,16,Yes,4,3,24,No,0,Active Employee
+EMP-1077,36,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,5812,6,No,3,3,20,No,0,Active Employee
+EMP-1078,38,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Master,13732,4,No,4,3,6,No,0,Active Employee
+EMP-1079,32,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,16969,13,No,4,3,5,No,0,Active Employee
+EMP-1080,44,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Bachelor,5300,2,No,1,2,5,Yes,1,Manager / Team Conflict
+EMP-1081,45,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,7701,6,Yes,4,2,26,No,0,Active Employee
+EMP-1082,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Master,8245,11,No,3,2,7,No,0,Active Employee
+EMP-1083,44,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,11253,1,Yes,3,3,8,Yes,1,Manager / Team Conflict
+EMP-1084,36,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Master,6412,2,Yes,1,3,1,No,0,Active Employee
+EMP-1085,19,18-25 (Early Career),Male,Asia-Pacific,Human Resources,Manager,Master,3195,1,No,3,2,19,No,0,Active Employee
+EMP-1086,32,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Master,2508,0,No,1,3,29,No,0,Active Employee
+EMP-1087,47,46-55 (Senior),Male,North America,Sales,Sales Representative,Master,6918,11,No,1,2,9,No,0,Active Employee
+EMP-1088,50,46-55 (Senior),Male,Europe,Research & Development,Laboratory Technician,Master,9147,5,No,2,3,25,Yes,1,Manager / Team Conflict
+EMP-1089,41,36-45 (Mid-Senior),Female,Latin America,Sales,Sales Representative,Bachelor,3964,0,Yes,4,4,11,No,0,Active Employee
+EMP-1090,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,2100,3,Yes,4,3,6,Yes,1,Lack of Career Growth
+EMP-1091,32,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Representative,Master,5010,0,No,4,3,29,No,0,Active Employee
+EMP-1092,34,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,High School,10078,6,No,4,3,29,No,0,Active Employee
+EMP-1093,51,46-55 (Senior),Male,North America,Sales,Sales Executive,Master,2100,2,No,4,2,6,Yes,1,Low Compensation / Pay
+EMP-1094,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,2100,2,No,2,3,1,Yes,1,Low Compensation / Pay
+EMP-1095,40,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,8511,0,Yes,4,2,7,No,0,Active Employee
+EMP-1096,46,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Representative,Master,7584,2,No,4,2,11,No,0,Active Employee
+EMP-1097,49,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Master,10383,0,No,4,3,12,No,0,Active Employee
+EMP-1098,42,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Master,16201,4,Yes,1,3,12,No,0,Active Employee
+EMP-1099,27,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Executive,Bachelor,5676,4,No,4,2,29,No,0,Active Employee
+EMP-1100,33,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,Master,2100,1,No,3,3,9,No,0,Active Employee
+EMP-1101,22,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,16307,4,No,3,2,9,No,0,Active Employee
+EMP-1102,32,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Bachelor,10864,5,No,2,3,5,Yes,1,Lack of Career Growth
+EMP-1103,19,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Associate,7837,1,No,2,3,4,No,0,Active Employee
+EMP-1104,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,6292,3,No,1,3,8,No,0,Active Employee
+EMP-1105,22,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Master,12963,4,No,4,3,7,Yes,1,Relocation / Personal
+EMP-1106,43,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,Bachelor,6160,0,Yes,4,4,1,No,0,Active Employee
+EMP-1107,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,2100,0,Yes,1,4,12,Yes,1,Low Compensation / Pay
+EMP-1108,35,26-35 (Mid-Early),Female,Europe,Sales,Sales Executive,Master,13363,17,No,3,3,19,No,0,Active Employee
+EMP-1109,27,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,11407,6,Yes,3,4,1,No,0,Active Employee
+EMP-1110,51,46-55 (Senior),Female,Asia-Pacific,Research & Development,Research Director,Bachelor,9104,2,No,4,3,15,No,0,Active Employee
+EMP-1111,25,18-25 (Early Career),Female,Europe,Sales,Sales Representative,Bachelor,2100,3,Yes,2,2,1,No,0,Active Employee
+EMP-1112,60,56+ (Veteran),Female,Asia-Pacific,Sales,Sales Representative,Master,11888,15,No,1,2,7,No,0,Active Employee
+EMP-1113,42,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,10434,1,Yes,3,3,3,No,0,Active Employee
+EMP-1114,32,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Bachelor,7155,7,No,3,3,1,No,0,Active Employee
+EMP-1115,35,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Associate,7231,4,No,1,3,3,No,0,Active Employee
+EMP-1116,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Bachelor,8187,4,No,4,3,2,No,0,Active Employee
+EMP-1117,30,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Bachelor,12708,7,Yes,3,3,8,Yes,1,Poor Work-Life Balance
+EMP-1118,32,26-35 (Mid-Early),Male,Europe,Sales,Manager,Associate,4661,6,Yes,3,1,2,Yes,1,Overtime & Burnout
+EMP-1119,45,36-45 (Mid-Senior),Female,Europe,Sales,Sales Representative,Associate,11137,0,No,3,2,1,Yes,1,Manager / Team Conflict
+EMP-1120,31,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,High School,9170,10,Yes,3,3,10,No,0,Active Employee
+EMP-1121,35,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Doctorate,5329,3,No,3,2,29,No,0,Active Employee
+EMP-1122,35,26-35 (Mid-Early),Female,Europe,Sales,Manager,Bachelor,5153,7,No,4,2,5,No,0,Active Employee
+EMP-1123,43,36-45 (Mid-Senior),Male,Asia-Pacific,Human Resources,Manager,Associate,5148,10,No,3,3,2,Yes,1,Low Compensation / Pay
+EMP-1124,20,18-25 (Early Career),Male,North America,Research & Development,Research Director,Bachelor,9333,2,No,4,3,29,No,0,Active Employee
+EMP-1125,33,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Master,14898,10,No,2,2,5,No,0,Active Employee
+EMP-1126,43,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Representative,Bachelor,7704,2,No,1,3,16,No,0,Active Employee
+EMP-1127,31,26-35 (Mid-Early),Male,North America,Human Resources,Manager,Associate,10264,13,No,4,3,4,No,0,Active Employee
+EMP-1128,22,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,12127,1,Yes,3,3,9,Yes,1,Lack of Career Growth
+EMP-1129,31,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,High School,6629,4,No,4,3,4,No,0,Active Employee
+EMP-1130,35,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,11705,3,No,4,3,1,No,0,Active Employee
+EMP-1131,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,High School,2151,1,No,4,4,7,Yes,1,Low Compensation / Pay
+EMP-1132,33,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Master,10926,6,No,3,4,2,No,0,Active Employee
+EMP-1133,22,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Executive,High School,6191,4,No,3,3,21,No,0,Active Employee
+EMP-1134,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,High School,10388,8,No,4,2,1,No,0,Active Employee
+EMP-1135,43,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,11362,0,No,4,2,1,No,0,Active Employee
+EMP-1136,29,26-35 (Mid-Early),Male,Asia-Pacific,Human Resources,Human Resources,Master,4202,4,No,2,2,6,Yes,1,Low Compensation / Pay
+EMP-1137,42,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Bachelor,6666,3,No,3,4,3,No,0,Active Employee
+EMP-1138,44,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Master,9651,16,Yes,4,3,17,No,0,Active Employee
+EMP-1139,29,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,10319,0,No,1,4,7,Yes,1,Lack of Career Growth
+EMP-1140,19,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Bachelor,7179,1,No,4,2,6,Yes,1,Low Compensation / Pay
+EMP-1141,39,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,8470,8,No,3,3,5,No,0,Active Employee
+EMP-1142,23,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,3603,5,No,2,3,12,No,0,Active Employee
+EMP-1143,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Master,2940,4,No,1,2,11,Yes,1,Low Compensation / Pay
+EMP-1144,36,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,High School,12712,2,No,4,3,7,No,0,Active Employee
+EMP-1145,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Master,12288,18,No,3,3,10,No,0,Active Employee
+EMP-1146,53,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,13681,2,Yes,1,3,3,No,0,Active Employee
+EMP-1147,33,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,10120,4,No,4,3,9,Yes,1,Manager / Team Conflict
+EMP-1148,34,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Bachelor,2302,0,No,1,1,3,Yes,1,Lack of Career Growth
+EMP-1149,50,46-55 (Senior),Male,Asia-Pacific,Human Resources,Manager,Bachelor,5361,0,Yes,4,2,7,No,0,Active Employee
+EMP-1150,27,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,10229,9,No,3,3,29,Yes,1,Poor Work-Life Balance
+EMP-1151,37,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,High School,8311,1,Yes,2,3,8,No,0,Active Employee
+EMP-1152,49,46-55 (Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,7731,1,No,3,2,10,No,0,Active Employee
+EMP-1153,30,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,7859,3,Yes,4,2,3,Yes,1,Overtime & Burnout
+EMP-1154,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Associate,9633,19,No,4,3,8,Yes,1,Lack of Career Growth
+EMP-1155,39,36-45 (Mid-Senior),Female,Europe,Research & Development,Laboratory Technician,Bachelor,6492,9,No,2,3,4,No,0,Active Employee
+EMP-1156,26,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,9799,3,No,1,3,5,No,0,Active Employee
+EMP-1157,36,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Master,5847,2,No,4,3,2,No,0,Active Employee
+EMP-1158,27,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Bachelor,8648,1,Yes,3,3,12,No,0,Active Employee
+EMP-1159,25,18-25 (Early Career),Female,Latin America,Research & Development,Research Director,High School,4711,7,No,4,3,4,No,0,Active Employee
+EMP-1160,44,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Associate,8796,0,No,3,3,10,No,0,Active Employee
+EMP-1161,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Master,9299,0,No,1,3,2,No,0,Active Employee
+EMP-1162,49,46-55 (Senior),Male,North America,Human Resources,Human Resources,Associate,11102,1,Yes,2,3,26,No,0,Active Employee
+EMP-1163,39,36-45 (Mid-Senior),Female,North America,Sales,Manager,High School,9985,1,No,2,2,5,Yes,1,Lack of Career Growth
+EMP-1164,35,26-35 (Mid-Early),Female,Europe,Sales,Manager,Associate,13521,15,No,4,1,29,No,0,Active Employee
+EMP-1165,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Associate,14220,0,No,2,3,4,No,0,Active Employee
+EMP-1166,40,36-45 (Mid-Senior),Male,Latin America,Sales,Manager,Master,10626,1,Yes,2,3,1,No,0,Active Employee
+EMP-1167,25,18-25 (Early Career),Male,Europe,Human Resources,Manager,Bachelor,12251,7,No,1,3,1,No,0,Active Employee
+EMP-1168,26,26-35 (Mid-Early),Male,Latin America,Research & Development,Healthcare Representative,Associate,6388,1,No,3,3,10,No,0,Active Employee
+EMP-1169,56,56+ (Veteran),Female,North America,Research & Development,Healthcare Representative,Bachelor,8561,8,No,3,2,3,No,0,Active Employee
+EMP-1170,35,26-35 (Mid-Early),Male,Latin America,Research & Development,Laboratory Technician,Bachelor,2100,6,No,3,3,9,No,0,Active Employee
+EMP-1171,46,46-55 (Senior),Male,North America,Sales,Sales Executive,Bachelor,4774,2,No,3,2,9,Yes,1,Lack of Career Growth
+EMP-1172,34,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,7325,1,No,4,3,11,No,0,Active Employee
+EMP-1173,38,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,High School,4967,3,No,2,2,5,No,0,Active Employee
+EMP-1174,32,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Bachelor,17724,14,No,3,2,2,No,0,Active Employee
+EMP-1175,48,46-55 (Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,9440,7,No,3,2,5,No,0,Active Employee
+EMP-1176,44,36-45 (Mid-Senior),Female,North America,Sales,Manager,Bachelor,12956,3,No,2,3,15,No,0,Active Employee
+EMP-1177,50,46-55 (Senior),Male,Europe,Sales,Manager,Master,8420,0,No,1,3,7,No,0,Active Employee
+EMP-1178,39,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,High School,2100,3,No,3,2,17,No,0,Active Employee
+EMP-1179,29,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,High School,9681,4,No,3,1,1,No,0,Active Employee
+EMP-1180,36,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Master,2599,3,No,3,3,29,No,0,Active Employee
+EMP-1181,23,18-25 (Early Career),Male,Latin America,Research & Development,Manufacturing Director,Bachelor,2100,1,No,3,3,17,No,0,Active Employee
+EMP-1182,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Master,6267,5,No,3,2,6,No,0,Active Employee
+EMP-1183,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,12354,4,No,1,3,12,No,0,Active Employee
+EMP-1184,39,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Associate,17430,10,Yes,4,2,19,No,0,Active Employee
+EMP-1185,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Associate,6444,4,No,3,3,9,No,0,Active Employee
+EMP-1186,36,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Master,9449,5,No,2,2,18,No,0,Active Employee
+EMP-1187,44,36-45 (Mid-Senior),Female,North America,Sales,Manager,High School,14364,13,No,3,3,16,No,0,Active Employee
+EMP-1188,45,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Representative,High School,11454,8,No,4,2,13,No,0,Active Employee
+EMP-1189,31,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Master,8515,2,No,1,3,8,No,0,Active Employee
+EMP-1190,30,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,9311,4,Yes,4,3,3,No,0,Active Employee
+EMP-1191,47,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Associate,7675,0,Yes,3,3,2,No,0,Active Employee
+EMP-1192,31,26-35 (Mid-Early),Female,Europe,Sales,Sales Representative,Associate,10094,8,No,4,3,7,No,0,Active Employee
+EMP-1193,42,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,9911,0,Yes,4,3,9,No,0,Active Employee
+EMP-1194,38,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,7327,15,No,3,3,25,No,0,Active Employee
+EMP-1195,29,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Master,8573,1,Yes,1,3,26,Yes,1,Lack of Career Growth
+EMP-1196,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,7025,3,Yes,2,3,1,No,0,Active Employee
+EMP-1197,29,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Master,14551,6,No,4,1,5,No,0,Active Employee
+EMP-1198,26,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Associate,16199,8,No,2,1,2,No,0,Active Employee
+EMP-1199,39,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Master,12380,19,Yes,4,3,22,No,0,Active Employee
+EMP-1200,55,46-55 (Senior),Male,Latin America,Sales,Sales Executive,Master,10558,9,No,4,2,1,No,0,Active Employee
+EMP-1201,20,18-25 (Early Career),Male,North America,Sales,Sales Representative,Master,3804,1,No,3,3,10,No,0,Active Employee
+EMP-1202,38,36-45 (Mid-Senior),Female,North America,Sales,Manager,Bachelor,8574,3,No,1,2,3,No,0,Active Employee
+EMP-1203,38,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Manager,Bachelor,8706,6,No,3,3,3,No,0,Active Employee
+EMP-1204,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Master,14534,6,No,3,2,4,No,0,Active Employee
+EMP-1205,38,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Master,6291,4,Yes,1,3,4,No,0,Active Employee
+EMP-1206,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,6748,5,No,1,2,6,No,0,Active Employee
+EMP-1207,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,7276,0,No,3,3,28,No,0,Active Employee
+EMP-1208,30,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Doctorate,7509,1,No,4,4,29,No,0,Active Employee
+EMP-1209,40,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Associate,9770,3,No,4,3,18,No,0,Active Employee
+EMP-1210,49,46-55 (Senior),Male,North America,Sales,Sales Executive,Master,7829,1,No,4,2,3,No,0,Active Employee
+EMP-1211,30,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Doctorate,2100,0,No,2,3,13,No,0,Active Employee
+EMP-1212,48,46-55 (Senior),Male,North America,Human Resources,Human Resources,Master,3702,15,No,4,1,17,No,0,Active Employee
+EMP-1213,33,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Bachelor,10432,3,No,3,3,3,No,0,Active Employee
+EMP-1214,49,46-55 (Senior),Female,Asia-Pacific,Sales,Manager,Master,6004,5,Yes,2,3,9,Yes,1,Manager / Team Conflict
+EMP-1215,19,18-25 (Early Career),Female,Latin America,Research & Development,Laboratory Technician,Master,7685,1,No,4,3,2,No,0,Active Employee
+EMP-1216,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Doctorate,2100,1,No,2,2,1,No,0,Active Employee
+EMP-1217,27,26-35 (Mid-Early),Female,Asia-Pacific,Human Resources,Manager,Bachelor,17266,9,No,2,2,2,No,0,Active Employee
+EMP-1218,31,26-35 (Mid-Early),Male,Latin America,Human Resources,Manager,Bachelor,12473,0,No,4,2,14,No,0,Active Employee
+EMP-1219,41,36-45 (Mid-Senior),Female,Europe,Human Resources,Manager,Associate,7635,5,No,4,2,29,No,0,Active Employee
+EMP-1220,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,High School,10457,0,Yes,3,2,2,No,0,Active Employee
+EMP-1221,19,18-25 (Early Career),Male,Latin America,Sales,Sales Executive,Master,6535,1,No,1,3,1,No,0,Active Employee
+EMP-1222,37,36-45 (Mid-Senior),Female,North America,Human Resources,Human Resources,Bachelor,19999,5,No,2,3,2,No,0,Active Employee
+EMP-1223,32,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,5326,7,No,2,3,8,No,0,Active Employee
+EMP-1224,33,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,5075,1,No,4,3,19,No,0,Active Employee
+EMP-1225,53,46-55 (Senior),Male,North America,Research & Development,Research Scientist,High School,4788,3,No,3,3,10,No,0,Active Employee
+EMP-1226,28,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Doctorate,2479,0,No,1,4,2,No,0,Active Employee
+EMP-1227,37,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,2100,4,No,3,3,11,Yes,1,Low Compensation / Pay
+EMP-1228,38,36-45 (Mid-Senior),Female,North America,Research & Development,Healthcare Representative,Bachelor,3786,2,Yes,4,2,11,No,0,Active Employee
+EMP-1229,56,56+ (Veteran),Male,Europe,Research & Development,Research Scientist,Master,2394,0,No,3,3,1,No,0,Active Employee
+EMP-1230,43,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Associate,15078,7,No,4,3,20,No,0,Active Employee
+EMP-1231,52,46-55 (Senior),Male,North America,Sales,Manager,Bachelor,6531,6,No,2,3,1,Yes,1,Manager / Team Conflict
+EMP-1232,28,26-35 (Mid-Early),Male,North America,Sales,Manager,Bachelor,2100,5,No,2,3,5,No,0,Active Employee
+EMP-1233,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,High School,11276,3,No,3,3,3,No,0,Active Employee
+EMP-1234,33,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Bachelor,16072,11,No,3,2,14,No,0,Active Employee
+EMP-1235,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Bachelor,2100,0,Yes,2,3,1,Yes,1,Lack of Career Growth
+EMP-1236,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Master,4586,7,Yes,2,3,3,No,0,Active Employee
+EMP-1237,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Director,Master,10991,6,No,2,2,4,No,0,Active Employee
+EMP-1238,40,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Master,9383,12,No,3,3,2,No,0,Active Employee
+EMP-1239,38,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,High School,13827,0,Yes,4,2,4,Yes,1,Overtime & Burnout
+EMP-1240,32,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,6524,8,No,4,3,13,No,0,Active Employee
+EMP-1241,31,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Bachelor,2100,0,No,4,3,25,No,0,Active Employee
+EMP-1242,44,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Bachelor,6564,3,Yes,4,2,6,No,0,Active Employee
+EMP-1243,48,46-55 (Senior),Female,North America,Research & Development,Laboratory Technician,Master,8454,4,No,4,3,2,No,0,Active Employee
+EMP-1244,52,46-55 (Senior),Male,North America,Sales,Manager,Associate,2341,1,Yes,3,2,13,No,0,Active Employee
+EMP-1245,47,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Doctorate,6184,5,No,2,3,5,Yes,1,Lack of Career Growth
+EMP-1246,42,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,9846,12,No,3,2,1,Yes,1,Overtime & Burnout
+EMP-1247,43,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,11571,7,No,4,2,2,No,0,Active Employee
+EMP-1248,25,18-25 (Early Career),Female,North America,Sales,Sales Executive,Master,16607,5,No,2,3,12,No,0,Active Employee
+EMP-1249,33,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Bachelor,2100,1,Yes,4,3,16,No,0,Active Employee
+EMP-1250,37,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,6978,2,Yes,4,2,9,Yes,1,Poor Work-Life Balance
+EMP-1251,42,36-45 (Mid-Senior),Female,Latin America,Sales,Manager,Associate,9778,1,No,2,3,20,No,0,Active Employee
+EMP-1252,24,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,6195,3,No,1,3,16,No,0,Active Employee
+EMP-1253,47,46-55 (Senior),Female,Latin America,Human Resources,Human Resources,Master,13242,29,Yes,1,3,2,Yes,1,Lack of Career Growth
+EMP-1254,34,26-35 (Mid-Early),Male,North America,Sales,Manager,High School,9882,16,No,2,2,7,Yes,1,Manager / Team Conflict
+EMP-1255,38,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Bachelor,9050,7,No,2,3,24,No,0,Active Employee
+EMP-1256,19,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Master,2100,1,No,3,4,17,No,0,Active Employee
+EMP-1257,32,26-35 (Mid-Early),Female,Latin America,Sales,Manager,Doctorate,7144,0,No,4,3,5,No,0,Active Employee
+EMP-1258,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,10037,6,No,4,3,29,No,0,Active Employee
+EMP-1259,22,18-25 (Early Career),Female,North America,Research & Development,Research Director,Bachelor,10162,4,No,1,1,5,Yes,1,Manager / Team Conflict
+EMP-1260,40,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Representative,Associate,7867,8,No,4,4,1,No,0,Active Employee
+EMP-1261,32,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Master,9874,12,No,1,3,1,No,0,Active Employee
+EMP-1262,48,46-55 (Senior),Female,North America,Research & Development,Healthcare Representative,Associate,2100,0,Yes,1,2,9,Yes,1,Overtime & Burnout
+EMP-1263,44,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,15952,9,No,2,1,2,No,0,Active Employee
+EMP-1264,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,5580,5,No,4,3,4,No,0,Active Employee
+EMP-1265,19,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Executive,Bachelor,15195,1,No,1,3,2,No,0,Active Employee
+EMP-1266,37,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Bachelor,16697,13,No,4,4,13,No,0,Active Employee
+EMP-1267,36,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,13526,6,No,3,3,14,No,0,Active Employee
+EMP-1268,41,36-45 (Mid-Senior),Male,North America,Sales,Manager,Doctorate,13339,0,Yes,3,3,9,No,0,Active Employee
+EMP-1269,49,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,10093,2,Yes,3,4,1,No,0,Active Employee
+EMP-1270,43,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Master,12095,4,No,4,3,12,No,0,Active Employee
+EMP-1271,38,36-45 (Mid-Senior),Female,North America,Sales,Sales Representative,Master,2100,4,No,1,1,8,No,0,Active Employee
+EMP-1272,30,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,12561,9,No,1,4,11,No,0,Active Employee
+EMP-1273,39,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,6375,5,No,3,2,1,No,0,Active Employee
+EMP-1274,21,18-25 (Early Career),Male,North America,Research & Development,Research Scientist,Associate,3741,0,No,3,3,2,No,0,Active Employee
+EMP-1275,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Master,10512,0,No,4,3,29,No,0,Active Employee
+EMP-1276,39,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,6966,1,Yes,2,3,3,No,0,Active Employee
+EMP-1277,39,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Associate,10245,2,Yes,4,3,6,No,0,Active Employee
+EMP-1278,48,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,3530,0,No,4,4,9,No,0,Active Employee
+EMP-1279,20,18-25 (Early Career),Male,Asia-Pacific,Sales,Sales Executive,Associate,8334,2,No,1,2,8,No,0,Active Employee
+EMP-1280,54,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,13723,18,Yes,2,3,1,Yes,1,Lack of Career Growth
+EMP-1281,38,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,11818,12,Yes,4,3,13,No,0,Active Employee
+EMP-1282,19,18-25 (Early Career),Male,Latin America,Research & Development,Healthcare Representative,High School,3236,1,No,2,3,3,No,0,Active Employee
+EMP-1283,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Bachelor,8614,1,No,2,4,8,No,0,Active Employee
+EMP-1284,20,18-25 (Early Career),Female,North America,Research & Development,Research Director,High School,5568,2,No,3,1,6,No,0,Active Employee
+EMP-1285,52,46-55 (Senior),Male,Latin America,Research & Development,Laboratory Technician,Bachelor,8596,0,No,4,3,1,No,0,Active Employee
+EMP-1286,40,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,11528,0,No,3,3,10,Yes,1,Lack of Career Growth
+EMP-1287,37,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,High School,2100,2,No,2,3,17,Yes,1,Low Compensation / Pay
+EMP-1288,50,46-55 (Senior),Male,Europe,Research & Development,Research Director,Bachelor,5191,3,No,4,2,17,No,0,Active Employee
+EMP-1289,37,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Associate,14880,5,Yes,4,2,20,No,0,Active Employee
+EMP-1290,36,36-45 (Mid-Senior),Female,Latin America,Sales,Manager,Bachelor,10712,7,No,4,3,14,No,0,Active Employee
+EMP-1291,35,26-35 (Mid-Early),Male,Latin America,Human Resources,Human Resources,Associate,2100,1,Yes,4,3,7,No,0,Active Employee
+EMP-1292,50,46-55 (Senior),Female,North America,Sales,Sales Representative,High School,5550,3,Yes,1,3,9,Yes,1,Lack of Career Growth
+EMP-1293,27,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Director,Associate,2741,0,No,2,3,1,No,0,Active Employee
+EMP-1294,27,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,4839,5,Yes,1,3,8,No,0,Active Employee
+EMP-1295,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Associate,12324,11,No,1,3,4,No,0,Active Employee
+EMP-1296,40,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,11132,7,No,2,2,4,No,0,Active Employee
+EMP-1297,26,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,High School,2100,0,No,4,2,10,Yes,1,Lack of Career Growth
+EMP-1298,23,18-25 (Early Career),Female,North America,Sales,Sales Executive,Master,6144,5,No,3,2,13,No,0,Active Employee
+EMP-1299,36,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Executive,High School,4893,1,No,4,3,10,No,0,Active Employee
+EMP-1300,20,18-25 (Early Career),Male,Europe,Sales,Manager,Master,3555,1,No,3,3,8,No,0,Active Employee
+EMP-1301,29,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,2100,9,No,3,3,1,Yes,1,Low Compensation / Pay
+EMP-1302,45,36-45 (Mid-Senior),Female,North America,Human Resources,Human Resources,Bachelor,15341,5,No,2,3,3,No,0,Active Employee
+EMP-1303,25,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Research Director,Associate,9716,0,No,1,4,2,No,0,Active Employee
+EMP-1304,27,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Associate,15227,2,No,4,1,20,No,0,Active Employee
+EMP-1305,38,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Master,4199,3,Yes,4,3,7,No,0,Active Employee
+EMP-1306,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Associate,14278,9,Yes,4,3,2,No,0,Active Employee
+EMP-1307,42,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,14653,0,No,4,3,1,No,0,Active Employee
+EMP-1308,42,36-45 (Mid-Senior),Male,North America,Sales,Manager,High School,2100,10,No,4,3,8,No,0,Active Employee
+EMP-1309,24,18-25 (Early Career),Male,Europe,Research & Development,Laboratory Technician,Bachelor,4000,0,Yes,4,3,7,No,0,Active Employee
+EMP-1310,34,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Bachelor,2315,12,No,4,3,13,No,0,Active Employee
+EMP-1311,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Master,10118,6,Yes,1,2,6,No,0,Active Employee
+EMP-1312,48,46-55 (Senior),Male,North America,Sales,Manager,Associate,18474,2,No,3,3,29,No,0,Active Employee
+EMP-1313,54,46-55 (Senior),Male,Europe,Research & Development,Manufacturing Director,Associate,8518,6,No,4,3,12,No,0,Active Employee
+EMP-1314,46,46-55 (Senior),Male,Latin America,Research & Development,Research Director,Master,11045,4,No,4,4,17,No,0,Active Employee
+EMP-1315,34,26-35 (Mid-Early),Male,North America,Human Resources,Manager,Master,13530,1,Yes,3,4,5,Yes,1,Lack of Career Growth
+EMP-1316,26,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,2100,3,No,3,3,10,Yes,1,Lack of Career Growth
+EMP-1317,32,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,4433,0,No,2,2,11,Yes,1,Low Compensation / Pay
+EMP-1318,30,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Associate,6102,2,No,3,3,2,No,0,Active Employee
+EMP-1319,54,46-55 (Senior),Male,North America,Sales,Manager,Master,3828,9,No,4,2,6,No,0,Active Employee
+EMP-1320,42,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Doctorate,2926,2,No,3,3,6,No,0,Active Employee
+EMP-1321,49,46-55 (Senior),Female,Asia-Pacific,Human Resources,Manager,High School,15249,26,Yes,4,2,2,No,0,Active Employee
+EMP-1322,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Master,10638,15,No,2,3,3,No,0,Active Employee
+EMP-1323,48,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,15909,20,No,3,2,9,No,0,Active Employee
+EMP-1324,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,Bachelor,13172,0,No,1,2,3,No,0,Active Employee
+EMP-1325,33,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Director,Bachelor,8915,0,Yes,3,3,29,Yes,1,Lack of Career Growth
+EMP-1326,55,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Master,13204,12,No,1,2,2,Yes,1,Lack of Career Growth
+EMP-1327,46,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Master,10371,0,No,3,2,1,No,0,Active Employee
+EMP-1328,37,36-45 (Mid-Senior),Female,Europe,Sales,Sales Executive,Bachelor,9681,3,Yes,1,2,15,No,0,Active Employee
+EMP-1329,34,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Bachelor,16777,12,No,3,4,12,No,0,Active Employee
+EMP-1330,41,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Master,5308,3,No,4,3,19,Yes,1,Overtime & Burnout
+EMP-1331,46,46-55 (Senior),Male,Europe,Research & Development,Manufacturing Director,High School,15048,6,No,4,1,12,No,0,Active Employee
+EMP-1332,31,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Director,Bachelor,2619,3,No,3,3,2,No,0,Active Employee
+EMP-1333,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,2100,2,No,3,2,7,Yes,1,Low Compensation / Pay
+EMP-1334,28,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,12384,10,Yes,1,3,1,Yes,1,Lack of Career Growth
+EMP-1335,19,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Master,11867,1,Yes,4,3,20,No,0,Active Employee
+EMP-1336,27,26-35 (Mid-Early),Male,Europe,Sales,Manager,Associate,3230,1,No,3,3,9,No,0,Active Employee
+EMP-1337,23,18-25 (Early Career),Male,North America,Research & Development,Research Scientist,Bachelor,8645,5,Yes,3,3,15,No,0,Active Employee
+EMP-1338,45,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Master,15641,11,Yes,4,2,2,No,0,Active Employee
+EMP-1339,20,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,High School,2753,2,No,4,3,15,Yes,1,Low Compensation / Pay
+EMP-1340,28,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Director,Master,7056,5,Yes,3,3,6,No,0,Active Employee
+EMP-1341,37,36-45 (Mid-Senior),Female,North America,Sales,Manager,Master,9408,11,No,2,3,2,No,0,Active Employee
+EMP-1342,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,10195,5,No,3,4,19,No,0,Active Employee
+EMP-1343,26,26-35 (Mid-Early),Male,Latin America,Research & Development,Laboratory Technician,Bachelor,13065,4,Yes,2,3,18,Yes,1,Manager / Team Conflict
+EMP-1344,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Associate,10372,7,No,3,2,19,No,0,Active Employee
+EMP-1345,36,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Master,8772,7,No,3,3,4,No,0,Active Employee
+EMP-1346,47,46-55 (Senior),Male,Asia-Pacific,Sales,Manager,Master,13740,8,Yes,3,3,1,No,0,Active Employee
+EMP-1347,45,36-45 (Mid-Senior),Male,North America,Sales,Manager,Associate,3435,0,No,4,3,4,No,0,Active Employee
+EMP-1348,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,3757,4,No,4,3,6,No,0,Active Employee
+EMP-1349,28,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Associate,17324,9,No,2,3,29,No,0,Active Employee
+EMP-1350,33,26-35 (Mid-Early),Male,North America,Sales,Manager,High School,6088,15,No,4,2,2,Yes,1,Poor Work-Life Balance
+EMP-1351,27,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Master,5964,8,Yes,4,4,2,Yes,1,Poor Work-Life Balance
+EMP-1352,31,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Bachelor,12491,4,No,4,1,14,No,0,Active Employee
+EMP-1353,21,18-25 (Early Career),Female,North America,Human Resources,Manager,Master,9570,3,No,2,3,18,No,0,Active Employee
+EMP-1354,46,46-55 (Senior),Male,Asia-Pacific,Human Resources,Manager,Associate,4760,1,Yes,1,2,8,Yes,1,Overtime & Burnout
+EMP-1355,19,18-25 (Early Career),Male,Latin America,Research & Development,Manufacturing Director,Master,6138,0,No,2,3,2,No,0,Active Employee
+EMP-1356,52,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,7191,4,Yes,1,3,7,Yes,1,Manager / Team Conflict
+EMP-1357,29,26-35 (Mid-Early),Male,North America,Human Resources,Human Resources,Bachelor,2100,1,No,1,3,7,No,0,Active Employee
+EMP-1358,29,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Bachelor,6910,0,Yes,4,4,4,Yes,1,Low Compensation / Pay
+EMP-1359,48,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,7960,4,No,4,3,10,No,0,Active Employee
+EMP-1360,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,9867,7,No,3,3,11,No,0,Active Employee
+EMP-1361,29,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Bachelor,4645,7,No,4,2,6,No,0,Active Employee
+EMP-1362,25,18-25 (Early Career),Male,Europe,Research & Development,Healthcare Representative,High School,6653,5,No,4,3,1,No,0,Active Employee
+EMP-1363,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,6659,1,No,2,3,8,No,0,Active Employee
+EMP-1364,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Associate,14490,10,Yes,1,3,8,No,0,Active Employee
+EMP-1365,23,18-25 (Early Career),Female,North America,Research & Development,Research Director,Master,6725,3,No,4,3,7,No,0,Active Employee
+EMP-1366,20,18-25 (Early Career),Female,North America,Sales,Sales Executive,Master,4423,2,No,4,3,4,No,0,Active Employee
+EMP-1367,52,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Master,3241,2,No,1,3,8,Yes,1,Low Compensation / Pay
+EMP-1368,37,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,5937,10,No,4,3,9,No,0,Active Employee
+EMP-1369,45,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Associate,11242,8,No,4,3,29,No,0,Active Employee
+EMP-1370,25,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Master,8552,6,No,2,3,8,Yes,1,Manager / Team Conflict
+EMP-1371,44,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,4222,0,Yes,2,3,13,No,0,Active Employee
+EMP-1372,42,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Representative,Master,7547,4,Yes,1,3,2,Yes,1,Lack of Career Growth
+EMP-1373,46,46-55 (Senior),Female,North America,Research & Development,Healthcare Representative,Bachelor,10749,0,Yes,4,2,4,No,0,Active Employee
+EMP-1374,19,18-25 (Early Career),Male,Europe,Research & Development,Healthcare Representative,Associate,8346,1,Yes,1,3,10,No,0,Active Employee
+EMP-1375,23,18-25 (Early Career),Female,North America,Research & Development,Research Director,Master,4885,5,No,4,1,1,No,0,Active Employee
+EMP-1376,37,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Associate,9885,4,No,1,2,17,No,0,Active Employee
+EMP-1377,38,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Scientist,High School,3668,0,No,1,1,6,No,0,Active Employee
+EMP-1378,46,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Bachelor,8559,2,No,4,2,5,No,0,Active Employee
+EMP-1379,51,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,10918,3,No,4,2,4,No,0,Active Employee
+EMP-1380,45,36-45 (Mid-Senior),Male,Latin America,Research & Development,Laboratory Technician,Bachelor,19957,12,No,3,2,1,No,0,Active Employee
+EMP-1381,41,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,9068,5,No,3,3,10,No,0,Active Employee
+EMP-1382,36,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,12289,2,No,1,3,3,No,0,Active Employee
+EMP-1383,26,26-35 (Mid-Early),Female,North America,Sales,Manager,Associate,6059,0,Yes,4,3,8,Yes,1,Low Compensation / Pay
+EMP-1384,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,6259,6,Yes,4,2,6,No,0,Active Employee
+EMP-1385,28,26-35 (Mid-Early),Female,Latin America,Sales,Manager,Master,4881,10,Yes,4,3,1,Yes,1,Lack of Career Growth
+EMP-1386,35,26-35 (Mid-Early),Male,Latin America,Research & Development,Healthcare Representative,Associate,7035,6,No,4,3,8,No,0,Active Employee
+EMP-1387,33,26-35 (Mid-Early),Male,Europe,Research & Development,Healthcare Representative,Master,4572,1,No,2,3,2,No,0,Active Employee
+EMP-1388,39,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,4348,7,No,3,1,11,No,0,Active Employee
+EMP-1389,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Bachelor,14126,8,No,4,3,6,No,0,Active Employee
+EMP-1390,30,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,10555,12,Yes,4,3,1,No,0,Active Employee
+EMP-1391,33,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Associate,10534,2,No,3,2,2,No,0,Active Employee
+EMP-1392,19,18-25 (Early Career),Male,North America,Sales,Sales Executive,Bachelor,4742,1,No,4,3,2,No,0,Active Employee
+EMP-1393,33,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,2100,2,No,1,3,8,No,0,Active Employee
+EMP-1394,46,46-55 (Senior),Female,North America,Human Resources,Manager,Master,2100,4,No,2,4,2,No,0,Active Employee
+EMP-1395,43,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Bachelor,14441,3,No,2,2,1,Yes,1,Manager / Team Conflict
+EMP-1396,47,46-55 (Senior),Female,North America,Research & Development,Manufacturing Director,Master,6467,7,No,3,4,14,Yes,1,Overtime & Burnout
+EMP-1397,54,46-55 (Senior),Male,Asia-Pacific,Sales,Manager,Associate,19999,24,No,3,3,3,No,0,Active Employee
+EMP-1398,29,26-35 (Mid-Early),Female,North America,Sales,Sales Representative,Master,8121,0,No,1,2,1,No,0,Active Employee
+EMP-1399,31,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,9784,1,Yes,3,3,6,No,0,Active Employee
+EMP-1400,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,11151,7,No,1,2,8,No,0,Active Employee
+EMP-1401,30,26-35 (Mid-Early),Female,Latin America,Research & Development,Manufacturing Director,Master,2315,3,No,3,3,3,No,0,Active Employee
+EMP-1402,40,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Master,6769,8,Yes,4,3,14,No,0,Active Employee
+EMP-1403,47,46-55 (Senior),Female,North America,Research & Development,Research Scientist,High School,13037,7,Yes,3,3,3,No,0,Active Employee
+EMP-1404,40,36-45 (Mid-Senior),Female,Europe,Research & Development,Laboratory Technician,High School,5779,0,No,2,2,19,Yes,1,Manager / Team Conflict
+EMP-1405,28,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Bachelor,12954,10,No,4,2,1,No,0,Active Employee
+EMP-1406,39,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,5295,1,Yes,3,4,14,Yes,1,Low Compensation / Pay
+EMP-1407,31,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,12732,7,No,2,3,9,No,0,Active Employee
+EMP-1408,38,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Associate,2100,5,No,3,1,6,No,0,Active Employee
+EMP-1409,26,26-35 (Mid-Early),Male,Europe,Sales,Manager,Associate,5750,8,No,4,2,14,No,0,Active Employee
+EMP-1410,36,36-45 (Mid-Senior),Female,Europe,Sales,Sales Executive,Associate,7614,10,Yes,4,2,19,No,0,Active Employee
+EMP-1411,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,5197,7,Yes,4,3,2,No,0,Active Employee
+EMP-1412,34,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Associate,2100,3,No,4,3,7,No,0,Active Employee
+EMP-1413,28,26-35 (Mid-Early),Female,Europe,Sales,Sales Representative,High School,4900,7,No,4,4,29,Yes,1,Manager / Team Conflict
+EMP-1414,22,18-25 (Early Career),Female,Europe,Research & Development,Research Scientist,Master,9011,4,Yes,1,2,9,No,0,Active Employee
+EMP-1415,38,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,9057,0,No,2,3,4,No,0,Active Employee
+EMP-1416,35,26-35 (Mid-Early),Female,North America,Sales,Sales Representative,High School,4526,0,Yes,4,4,29,No,0,Active Employee
+EMP-1417,32,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Manager,Master,2100,1,No,2,2,22,No,0,Active Employee
+EMP-1418,41,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,19075,9,No,4,2,5,No,0,Active Employee
+EMP-1419,37,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,4708,2,No,2,1,12,No,0,Active Employee
+EMP-1420,31,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Associate,4093,7,No,4,3,2,Yes,1,Lack of Career Growth
+EMP-1421,44,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Master,12859,12,No,3,3,29,Yes,1,Overtime & Burnout
+EMP-1422,32,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,High School,11960,14,No,2,2,13,No,0,Active Employee
+EMP-1423,50,46-55 (Senior),Male,Asia-Pacific,Sales,Manager,Bachelor,9814,3,No,2,3,4,No,0,Active Employee
+EMP-1424,35,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Associate,9734,6,Yes,3,3,2,No,0,Active Employee
+EMP-1425,35,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Associate,2666,0,No,2,2,2,No,0,Active Employee
+EMP-1426,25,18-25 (Early Career),Male,North America,Sales,Sales Representative,High School,3851,0,Yes,1,3,7,Yes,1,Low Compensation / Pay
+EMP-1427,43,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,9072,15,No,3,3,6,No,0,Active Employee
+EMP-1428,42,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Master,2100,2,Yes,1,3,4,No,0,Active Employee
+EMP-1429,35,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,Bachelor,12545,15,Yes,1,3,1,No,0,Active Employee
+EMP-1430,42,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,11912,0,No,3,2,14,No,0,Active Employee
+EMP-1431,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Associate,13587,19,No,2,2,1,Yes,1,Lack of Career Growth
+EMP-1432,30,26-35 (Mid-Early),Female,North America,Sales,Sales Representative,Doctorate,7081,2,No,3,2,8,No,0,Active Employee
+EMP-1433,49,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Master,6226,3,No,3,3,2,No,0,Active Employee
+EMP-1434,43,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,3326,1,No,4,3,5,No,0,Active Employee
+EMP-1435,26,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,High School,17100,3,No,3,3,3,No,0,Active Employee
+EMP-1436,30,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,8868,8,Yes,3,1,11,Yes,1,Poor Work-Life Balance
+EMP-1437,60,56+ (Veteran),Female,Europe,Sales,Sales Executive,Master,5057,3,No,3,3,2,No,0,Active Employee
+EMP-1438,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,15550,0,No,3,3,3,No,0,Active Employee
+EMP-1439,34,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Director,Bachelor,8260,6,No,3,3,29,No,0,Active Employee
+EMP-1440,46,46-55 (Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,High School,13768,2,Yes,4,3,12,No,0,Active Employee
+EMP-1441,35,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Master,9917,2,Yes,4,3,5,No,0,Active Employee
+EMP-1442,39,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,2780,0,Yes,4,2,7,Yes,1,Overtime & Burnout
+EMP-1443,31,26-35 (Mid-Early),Female,North America,Sales,Manager,Master,9688,2,No,1,2,7,No,0,Active Employee
+EMP-1444,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,Master,19999,0,Yes,3,3,28,No,0,Active Employee
+EMP-1445,37,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,15236,1,No,1,3,9,Yes,1,Manager / Team Conflict
+EMP-1446,39,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Associate,5516,8,No,3,3,16,No,0,Active Employee
+EMP-1447,42,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,4945,0,No,2,3,3,No,0,Active Employee
+EMP-1448,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,High School,12383,2,No,1,3,18,No,0,Active Employee
+EMP-1449,42,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,Bachelor,10781,12,No,3,3,17,No,0,Active Employee
+EMP-1450,40,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Scientist,Bachelor,8805,4,No,4,3,2,No,0,Active Employee
+EMP-1451,41,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,2100,3,No,2,2,3,No,0,Active Employee
+EMP-1452,26,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Associate,12383,8,No,4,3,6,No,0,Active Employee
+EMP-1453,28,26-35 (Mid-Early),Female,North America,Sales,Manager,Associate,11711,1,No,1,2,26,No,0,Active Employee
+EMP-1454,45,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Doctorate,2787,2,No,1,2,1,No,0,Active Employee
+EMP-1455,29,26-35 (Mid-Early),Male,Europe,Sales,Manager,Bachelor,7698,9,No,1,1,1,No,0,Active Employee
+EMP-1456,19,18-25 (Early Career),Female,Asia-Pacific,Sales,Manager,Master,16382,0,No,1,1,5,No,0,Active Employee
+EMP-1457,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Master,10835,1,No,2,3,3,No,0,Active Employee
+EMP-1458,24,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Associate,11452,2,Yes,4,1,20,No,0,Active Employee
+EMP-1459,30,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Associate,13014,7,No,4,4,11,No,0,Active Employee
+EMP-1460,38,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,9985,4,Yes,4,4,6,No,0,Active Employee
+EMP-1461,27,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Representative,High School,10560,2,No,3,1,14,No,0,Active Employee
+EMP-1462,35,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,4011,0,No,3,4,2,No,0,Active Employee
+EMP-1463,43,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,3146,1,Yes,1,2,8,No,0,Active Employee
+EMP-1464,46,46-55 (Senior),Female,North America,Research & Development,Manufacturing Director,Bachelor,2100,11,Yes,1,3,2,No,0,Active Employee
+EMP-1465,33,26-35 (Mid-Early),Female,North America,Sales,Sales Representative,Master,12649,7,No,3,3,29,No,0,Active Employee
+EMP-1466,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Master,7383,8,Yes,3,3,6,No,0,Active Employee
+EMP-1467,27,26-35 (Mid-Early),Female,Latin America,Research & Development,Manufacturing Director,Master,11900,3,Yes,4,1,9,Yes,1,Overtime & Burnout
+EMP-1468,49,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,9436,7,Yes,2,4,12,No,0,Active Employee
+EMP-1469,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,13340,3,No,2,3,19,Yes,1,Manager / Team Conflict
+EMP-1470,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Associate,4338,4,No,2,3,10,No,0,Active Employee
+EMP-1471,51,46-55 (Senior),Male,Latin America,Research & Development,Research Director,Bachelor,9580,0,No,4,4,7,No,0,Active Employee
+EMP-1472,56,56+ (Veteran),Male,North America,Sales,Manager,Master,11533,6,No,1,4,9,Yes,1,Manager / Team Conflict
+EMP-1473,43,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Master,10511,5,No,1,2,6,No,0,Active Employee
+EMP-1474,34,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Master,13672,6,Yes,3,3,18,No,0,Active Employee
+EMP-1475,35,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Executive,High School,12600,14,No,2,3,26,Yes,1,Lack of Career Growth
+EMP-1476,43,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Master,8562,10,Yes,4,2,4,No,0,Active Employee
+EMP-1477,30,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Director,Master,14436,12,No,3,3,8,No,0,Active Employee
+EMP-1478,46,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,11062,1,Yes,4,3,6,No,0,Active Employee
+EMP-1479,20,18-25 (Early Career),Female,Latin America,Research & Development,Laboratory Technician,Associate,4235,2,No,1,3,3,No,0,Active Employee
+EMP-1480,44,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Associate,15060,19,No,2,3,15,No,0,Active Employee
+EMP-1481,37,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,3595,4,No,1,2,7,No,0,Active Employee
+EMP-1482,38,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,6039,3,No,3,2,7,No,0,Active Employee
+EMP-1483,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,6088,2,No,4,2,19,Yes,1,Low Compensation / Pay
+EMP-1484,32,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Master,4506,1,Yes,4,1,17,Yes,1,Poor Work-Life Balance
+EMP-1485,44,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Bachelor,3657,6,Yes,4,4,3,No,0,Active Employee
+EMP-1486,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Bachelor,3503,5,Yes,4,3,5,Yes,1,Lack of Career Growth
+EMP-1487,23,18-25 (Early Career),Female,Europe,Human Resources,Human Resources,Associate,15214,5,Yes,3,3,13,No,0,Active Employee
+EMP-1488,35,26-35 (Mid-Early),Female,Europe,Research & Development,Healthcare Representative,Bachelor,6527,7,No,4,3,6,No,0,Active Employee
+EMP-1489,34,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Bachelor,16743,12,No,2,2,3,No,0,Active Employee
+EMP-1490,19,18-25 (Early Career),Male,Europe,Research & Development,Research Scientist,Master,15511,1,No,2,2,9,Yes,1,Manager / Team Conflict
+EMP-1491,37,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,High School,2100,3,No,3,3,2,No,0,Active Employee
+EMP-1492,48,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Representative,Master,12091,19,Yes,3,3,3,No,0,Active Employee
+EMP-1493,45,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Manager,Bachelor,11344,14,No,3,3,1,No,0,Active Employee
+EMP-1494,23,18-25 (Early Career),Male,North America,Research & Development,Laboratory Technician,Associate,5085,2,No,3,3,13,No,0,Active Employee
+EMP-1495,48,46-55 (Senior),Male,Latin America,Sales,Manager,Bachelor,9088,13,Yes,4,3,9,No,0,Active Employee
+EMP-1496,26,26-35 (Mid-Early),Female,Europe,Sales,Sales Representative,Associate,11885,7,Yes,2,3,8,Yes,1,Manager / Team Conflict
+EMP-1497,51,46-55 (Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,11746,10,No,3,3,5,No,0,Active Employee
+EMP-1498,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,4461,4,No,2,2,1,Yes,1,Lack of Career Growth
+EMP-1499,49,46-55 (Senior),Male,Europe,Research & Development,Research Director,Bachelor,12239,12,No,1,1,5,Yes,1,Manager / Team Conflict
+EMP-1500,46,46-55 (Senior),Male,North America,Sales,Sales Executive,Doctorate,9833,7,Yes,4,3,4,No,0,Active Employee
+EMP-1501,39,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Associate,12211,2,Yes,1,2,15,No,0,Active Employee
+EMP-1502,28,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Master,2298,0,No,4,2,1,No,0,Active Employee
+EMP-1503,56,56+ (Veteran),Male,Europe,Research & Development,Laboratory Technician,Bachelor,14457,9,No,4,3,5,No,0,Active Employee
+EMP-1504,20,18-25 (Early Career),Female,North America,Research & Development,Research Director,Bachelor,5345,0,No,1,2,3,No,0,Active Employee
+EMP-1505,20,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Scientist,Master,3078,0,Yes,4,3,2,Yes,1,Lack of Career Growth
+EMP-1506,43,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,High School,11349,4,Yes,4,2,18,No,0,Active Employee
+EMP-1507,33,26-35 (Mid-Early),Female,Latin America,Research & Development,Laboratory Technician,Associate,7423,15,No,1,2,1,No,0,Active Employee
+EMP-1508,19,18-25 (Early Career),Female,North America,Research & Development,Laboratory Technician,Bachelor,7660,1,No,3,2,7,No,0,Active Employee
+EMP-1509,19,18-25 (Early Career),Male,Europe,Human Resources,Human Resources,Associate,8158,1,No,3,2,9,No,0,Active Employee
+EMP-1510,36,36-45 (Mid-Senior),Female,Europe,Sales,Sales Executive,High School,2100,0,Yes,3,3,1,No,0,Active Employee
+EMP-1511,19,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,Master,10117,1,No,4,3,1,No,0,Active Employee
+EMP-1512,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,High School,5400,1,No,4,3,5,No,0,Active Employee
+EMP-1513,49,46-55 (Senior),Female,Europe,Research & Development,Manufacturing Director,Bachelor,3786,0,No,4,2,18,No,0,Active Employee
+EMP-1514,49,46-55 (Senior),Female,Europe,Research & Development,Research Director,Bachelor,10731,0,No,1,4,6,No,0,Active Employee
+EMP-1515,44,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,High School,2100,0,No,4,2,12,No,0,Active Employee
+EMP-1516,35,26-35 (Mid-Early),Female,Europe,Sales,Sales Executive,Bachelor,8166,5,No,4,4,7,No,0,Active Employee
+EMP-1517,52,46-55 (Senior),Female,Asia-Pacific,Human Resources,Human Resources,Master,4563,3,Yes,1,3,10,No,0,Active Employee
+EMP-1518,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Associate,10498,4,No,4,3,4,No,0,Active Employee
+EMP-1519,29,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Director,Master,4955,5,No,4,3,9,Yes,1,Low Compensation / Pay
+EMP-1520,22,18-25 (Early Career),Female,Asia-Pacific,Sales,Manager,High School,3025,4,Yes,1,2,9,No,0,Active Employee
+EMP-1521,43,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,Master,5381,7,No,1,3,9,Yes,1,Lack of Career Growth
+EMP-1522,48,46-55 (Senior),Male,Europe,Sales,Sales Representative,Bachelor,7419,5,No,4,3,10,No,0,Active Employee
+EMP-1523,42,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,12942,11,No,3,2,6,No,0,Active Employee
+EMP-1524,34,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Bachelor,8485,6,No,2,3,3,No,0,Active Employee
+EMP-1525,35,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,8006,4,No,1,3,7,No,0,Active Employee
+EMP-1526,39,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,10357,5,No,1,2,20,Yes,1,Lack of Career Growth
+EMP-1527,35,26-35 (Mid-Early),Female,North America,Human Resources,Manager,Bachelor,4160,17,No,2,2,11,Yes,1,Lack of Career Growth
+EMP-1528,31,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Bachelor,11085,9,No,1,3,1,No,0,Active Employee
+EMP-1529,54,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,7387,8,No,3,3,2,No,0,Active Employee
+EMP-1530,50,46-55 (Senior),Female,North America,Research & Development,Healthcare Representative,Bachelor,12503,0,No,3,2,3,No,0,Active Employee
+EMP-1531,19,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Master,5181,1,No,4,3,1,No,0,Active Employee
+EMP-1532,46,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,High School,11554,21,No,3,3,4,No,0,Active Employee
+EMP-1533,21,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,13152,3,No,3,2,16,No,0,Active Employee
+EMP-1534,45,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Master,2691,0,No,2,3,6,No,0,Active Employee
+EMP-1535,37,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,2100,5,No,4,4,27,No,0,Active Employee
+EMP-1536,42,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,Bachelor,5418,2,No,1,3,4,No,0,Active Employee
+EMP-1537,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Master,15326,15,Yes,3,2,1,No,0,Active Employee
+EMP-1538,31,26-35 (Mid-Early),Female,North America,Sales,Sales Representative,Master,2100,6,No,2,4,29,No,0,Active Employee
+EMP-1539,32,26-35 (Mid-Early),Male,North America,Sales,Manager,Bachelor,2100,2,No,3,1,6,No,0,Active Employee
+EMP-1540,37,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Master,16796,17,No,3,3,29,No,0,Active Employee
+EMP-1541,19,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,Associate,5970,1,Yes,4,1,23,No,0,Active Employee
+EMP-1542,35,26-35 (Mid-Early),Female,Europe,Research & Development,Healthcare Representative,Associate,2100,0,No,4,3,2,No,0,Active Employee
+EMP-1543,25,18-25 (Early Career),Female,Europe,Sales,Sales Executive,Master,7101,7,Yes,1,3,8,Yes,1,Lack of Career Growth
+EMP-1544,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,17762,7,No,3,2,6,No,0,Active Employee
+EMP-1545,39,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Master,6719,7,Yes,2,3,5,Yes,1,Manager / Team Conflict
+EMP-1546,46,46-55 (Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,12556,0,Yes,3,3,8,Yes,1,Lack of Career Growth
+EMP-1547,53,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,11731,0,No,4,2,2,No,0,Active Employee
+EMP-1548,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,11696,5,No,2,2,10,No,0,Active Employee
+EMP-1549,19,18-25 (Early Career),Male,North America,Research & Development,Research Scientist,Associate,3094,1,No,2,2,2,No,0,Active Employee
+EMP-1550,28,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,High School,2100,2,No,3,2,6,Yes,1,Low Compensation / Pay
+EMP-1551,34,26-35 (Mid-Early),Female,Europe,Research & Development,Manufacturing Director,Master,15951,9,No,4,2,17,No,0,Active Employee
+EMP-1552,45,36-45 (Mid-Senior),Female,North America,Sales,Sales Representative,Bachelor,8704,3,Yes,2,3,5,No,0,Active Employee
+EMP-1553,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,14578,11,Yes,4,3,5,No,0,Active Employee
+EMP-1554,37,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Master,6629,1,No,4,4,20,No,0,Active Employee
+EMP-1555,46,46-55 (Senior),Male,North America,Sales,Sales Executive,High School,11579,12,Yes,3,3,17,Yes,1,Low Compensation / Pay
+EMP-1556,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,5472,1,No,4,3,7,No,0,Active Employee
+EMP-1557,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,7048,8,No,3,3,8,No,0,Active Employee
+EMP-1558,37,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Master,3513,10,No,3,3,2,Yes,1,Low Compensation / Pay
+EMP-1559,22,18-25 (Early Career),Female,Latin America,Human Resources,Manager,Bachelor,5462,0,No,3,3,7,No,0,Active Employee
+EMP-1560,49,46-55 (Senior),Female,Europe,Sales,Manager,Bachelor,7028,0,No,3,3,23,Yes,1,Manager / Team Conflict
+EMP-1561,50,46-55 (Senior),Male,Latin America,Research & Development,Manufacturing Director,Bachelor,10512,1,No,3,3,12,No,0,Active Employee
+EMP-1562,54,46-55 (Senior),Male,North America,Sales,Sales Executive,Master,9550,4,Yes,2,3,12,No,0,Active Employee
+EMP-1563,25,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Manufacturing Director,Associate,4278,1,No,2,4,17,No,0,Active Employee
+EMP-1564,31,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,3236,3,Yes,3,3,13,No,0,Active Employee
+EMP-1565,29,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,12246,1,No,1,3,1,No,0,Active Employee
+EMP-1566,36,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,High School,5275,0,No,2,3,3,Yes,1,Manager / Team Conflict
+EMP-1567,46,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Master,11192,5,No,4,2,2,No,0,Active Employee
+EMP-1568,47,46-55 (Senior),Male,North America,Research & Development,Research Director,Master,5251,11,No,4,2,4,No,0,Active Employee
+EMP-1569,37,36-45 (Mid-Senior),Female,Europe,Human Resources,Manager,Bachelor,9534,0,No,4,3,4,No,0,Active Employee
+EMP-1570,38,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,14766,12,No,2,3,1,Yes,1,Lack of Career Growth
+EMP-1571,50,46-55 (Senior),Male,North America,Sales,Manager,Master,7844,0,No,2,3,1,No,0,Active Employee
+EMP-1572,32,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Associate,7160,0,No,4,1,5,No,0,Active Employee
+EMP-1573,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,7457,0,No,1,3,4,No,0,Active Employee
+EMP-1574,35,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Master,3448,4,No,3,4,9,No,0,Active Employee
+EMP-1575,45,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Associate,12890,3,Yes,4,3,12,Yes,1,Lack of Career Growth
+EMP-1576,37,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,6591,0,No,1,4,7,No,0,Active Employee
+EMP-1577,23,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Executive,Bachelor,5425,5,Yes,1,3,11,Yes,1,Lack of Career Growth
+EMP-1578,30,26-35 (Mid-Early),Male,Latin America,Sales,Sales Executive,Master,9252,12,Yes,1,2,1,Yes,1,Overtime & Burnout
+EMP-1579,50,46-55 (Senior),Male,Europe,Research & Development,Research Director,Bachelor,18252,19,No,4,3,18,No,0,Active Employee
+EMP-1580,24,18-25 (Early Career),Female,Europe,Research & Development,Healthcare Representative,Associate,5888,3,No,4,3,19,No,0,Active Employee
+EMP-1581,45,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,8480,0,No,1,3,3,No,0,Active Employee
+EMP-1582,24,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Associate,4498,0,Yes,1,3,4,No,0,Active Employee
+EMP-1583,44,36-45 (Mid-Senior),Female,Latin America,Research & Development,Laboratory Technician,Master,2100,2,No,4,1,6,Yes,1,Low Compensation / Pay
+EMP-1584,45,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Master,7378,1,No,2,3,2,No,0,Active Employee
+EMP-1585,41,36-45 (Mid-Senior),Male,Europe,Sales,Sales Executive,Associate,14718,14,No,2,2,15,Yes,1,Manager / Team Conflict
+EMP-1586,47,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,12277,6,No,3,3,10,No,0,Active Employee
+EMP-1587,46,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,2100,0,Yes,4,3,29,Yes,1,Low Compensation / Pay
+EMP-1588,33,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,2487,15,Yes,3,2,9,No,0,Active Employee
+EMP-1589,46,46-55 (Senior),Female,North America,Sales,Sales Executive,Master,13933,13,No,2,3,8,No,0,Active Employee
+EMP-1590,36,36-45 (Mid-Senior),Female,Europe,Human Resources,Manager,Doctorate,6684,6,Yes,4,3,2,No,0,Active Employee
+EMP-1591,41,36-45 (Mid-Senior),Female,North America,Sales,Sales Representative,Bachelor,12339,2,No,2,3,4,No,0,Active Employee
+EMP-1592,30,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Associate,6082,3,No,1,3,11,Yes,1,Manager / Team Conflict
+EMP-1593,44,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Master,3014,3,No,2,3,14,No,0,Active Employee
+EMP-1594,31,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,4294,3,No,2,1,14,No,0,Active Employee
+EMP-1595,33,26-35 (Mid-Early),Female,Europe,Research & Development,Healthcare Representative,High School,5987,2,No,2,4,29,No,0,Active Employee
+EMP-1596,39,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Master,4079,0,Yes,1,4,11,No,0,Active Employee
+EMP-1597,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,5829,3,No,1,1,3,No,0,Active Employee
+EMP-1598,33,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Associate,8975,5,No,3,4,28,No,0,Active Employee
+EMP-1599,47,46-55 (Senior),Female,North America,Sales,Sales Representative,Master,11852,0,No,4,3,8,No,0,Active Employee
+EMP-1600,50,46-55 (Senior),Male,Latin America,Research & Development,Research Director,Associate,7696,10,No,3,4,22,No,0,Active Employee
+EMP-1601,36,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Doctorate,15535,7,No,2,3,3,No,0,Active Employee
+EMP-1602,36,36-45 (Mid-Senior),Male,Latin America,Research & Development,Laboratory Technician,Associate,9871,11,Yes,3,3,8,No,0,Active Employee
+EMP-1603,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Associate,6087,0,No,3,3,28,Yes,1,Lack of Career Growth
+EMP-1604,43,36-45 (Mid-Senior),Male,North America,Sales,Manager,Master,2100,0,No,3,3,2,No,0,Active Employee
+EMP-1605,31,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,2100,0,No,3,2,16,No,0,Active Employee
+EMP-1606,33,26-35 (Mid-Early),Male,Latin America,Research & Development,Healthcare Representative,Associate,10229,2,No,3,2,4,No,0,Active Employee
+EMP-1607,34,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Master,6418,5,No,3,3,1,No,0,Active Employee
+EMP-1608,31,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,5294,1,Yes,4,1,8,No,0,Active Employee
+EMP-1609,46,46-55 (Senior),Female,North America,Research & Development,Manufacturing Director,Associate,2675,0,No,2,3,5,Yes,1,Low Compensation / Pay
+EMP-1610,30,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Associate,9324,12,Yes,1,1,4,No,0,Active Employee
+EMP-1611,27,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,12419,9,No,4,1,9,No,0,Active Employee
+EMP-1612,48,46-55 (Senior),Male,Latin America,Sales,Sales Executive,Associate,11713,9,Yes,4,1,10,Yes,1,Overtime & Burnout
+EMP-1613,26,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,6782,1,Yes,1,3,2,Yes,1,Lack of Career Growth
+EMP-1614,35,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,High School,12802,4,No,4,2,2,No,0,Active Employee
+EMP-1615,28,26-35 (Mid-Early),Male,Latin America,Sales,Manager,Bachelor,10681,4,Yes,1,3,14,No,0,Active Employee
+EMP-1616,21,18-25 (Early Career),Male,Europe,Sales,Manager,Bachelor,6804,3,No,4,3,18,No,0,Active Employee
+EMP-1617,36,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Bachelor,14670,10,No,4,3,26,No,0,Active Employee
+EMP-1618,42,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,15463,21,No,3,3,17,No,0,Active Employee
+EMP-1619,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Associate,5832,3,No,4,3,15,No,0,Active Employee
+EMP-1620,45,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,13856,2,Yes,3,2,4,No,0,Active Employee
+EMP-1621,54,46-55 (Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Associate,10797,4,No,4,4,13,No,0,Active Employee
+EMP-1622,47,46-55 (Senior),Female,Europe,Research & Development,Healthcare Representative,Bachelor,11788,17,No,3,3,3,Yes,1,Low Compensation / Pay
+EMP-1623,27,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Master,7652,5,No,1,3,3,Yes,1,Lack of Career Growth
+EMP-1624,36,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,2100,2,No,3,2,13,Yes,1,Low Compensation / Pay
+EMP-1625,46,46-55 (Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Master,9792,7,Yes,4,3,27,Yes,1,Overtime & Burnout
+EMP-1626,44,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,13281,6,No,1,3,9,No,0,Active Employee
+EMP-1627,25,18-25 (Early Career),Female,North America,Research & Development,Healthcare Representative,Master,5597,0,No,3,4,1,No,0,Active Employee
+EMP-1628,37,36-45 (Mid-Senior),Female,North America,Sales,Manager,Master,7482,2,No,3,2,1,No,0,Active Employee
+EMP-1629,46,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,17037,22,No,4,3,18,Yes,1,Low Compensation / Pay
+EMP-1630,47,46-55 (Senior),Male,Latin America,Research & Development,Research Director,Bachelor,6233,1,No,3,1,6,No,0,Active Employee
+EMP-1631,37,36-45 (Mid-Senior),Female,Latin America,Sales,Sales Executive,Bachelor,5760,2,Yes,4,3,19,No,0,Active Employee
+EMP-1632,21,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Representative,Master,11673,3,Yes,4,4,4,Yes,1,Low Compensation / Pay
+EMP-1633,49,46-55 (Senior),Female,North America,Human Resources,Manager,Associate,13433,14,No,4,3,8,No,0,Active Employee
+EMP-1634,36,36-45 (Mid-Senior),Male,North America,Sales,Manager,Associate,9727,2,No,2,3,10,No,0,Active Employee
+EMP-1635,34,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,12586,13,No,3,3,17,Yes,1,Lack of Career Growth
+EMP-1636,25,18-25 (Early Career),Male,North America,Sales,Manager,Bachelor,2100,7,No,4,3,9,Yes,1,Low Compensation / Pay
+EMP-1637,34,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Master,4952,0,Yes,1,4,2,No,0,Active Employee
+EMP-1638,25,18-25 (Early Career),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,3452,1,No,3,4,15,No,0,Active Employee
+EMP-1639,47,46-55 (Senior),Male,Europe,Sales,Manager,Associate,8763,2,No,3,3,1,No,0,Active Employee
+EMP-1640,36,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,10302,4,No,3,4,6,No,0,Active Employee
+EMP-1641,54,46-55 (Senior),Female,Europe,Research & Development,Research Director,Associate,14552,1,No,4,2,7,No,0,Active Employee
+EMP-1642,34,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Doctorate,7588,16,No,3,3,5,No,0,Active Employee
+EMP-1643,26,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Bachelor,2100,8,No,4,4,18,No,0,Active Employee
+EMP-1644,45,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Master,5451,12,No,4,3,7,No,0,Active Employee
+EMP-1645,50,46-55 (Senior),Male,Asia-Pacific,Sales,Manager,Bachelor,12266,3,Yes,4,3,29,Yes,1,Lack of Career Growth
+EMP-1646,52,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,12989,0,No,3,2,1,No,0,Active Employee
+EMP-1647,42,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,4102,1,No,4,3,13,Yes,1,Lack of Career Growth
+EMP-1648,42,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,9352,1,Yes,2,3,5,No,0,Active Employee
+EMP-1649,45,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Master,4035,2,Yes,3,3,1,Yes,1,Low Compensation / Pay
+EMP-1650,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,15099,4,Yes,3,3,3,No,0,Active Employee
+EMP-1651,28,26-35 (Mid-Early),Male,Asia-Pacific,Human Resources,Manager,Associate,5948,7,No,1,1,9,Yes,1,Lack of Career Growth
+EMP-1652,31,26-35 (Mid-Early),Female,Europe,Sales,Manager,Associate,5483,0,No,2,3,4,No,0,Active Employee
+EMP-1653,37,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,High School,15485,4,No,4,1,8,No,0,Active Employee
+EMP-1654,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Doctorate,7623,6,Yes,3,3,2,No,0,Active Employee
+EMP-1655,54,46-55 (Senior),Male,North America,Research & Development,Research Director,Master,15589,12,No,1,3,5,No,0,Active Employee
+EMP-1656,40,36-45 (Mid-Senior),Male,Latin America,Research & Development,Laboratory Technician,Master,2992,0,Yes,2,3,3,No,0,Active Employee
+EMP-1657,19,18-25 (Early Career),Male,Latin America,Research & Development,Research Scientist,High School,9673,1,No,1,3,2,No,0,Active Employee
+EMP-1658,44,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,2100,2,No,4,3,9,No,0,Active Employee
+EMP-1659,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,High School,9267,4,No,4,3,8,No,0,Active Employee
+EMP-1660,53,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Director,Bachelor,10777,12,No,1,3,12,Yes,1,Lack of Career Growth
+EMP-1661,34,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,11178,3,No,4,3,18,No,0,Active Employee
+EMP-1662,44,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,4868,2,No,3,3,9,No,0,Active Employee
+EMP-1663,37,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Bachelor,8217,8,No,1,2,9,No,0,Active Employee
+EMP-1664,46,46-55 (Senior),Female,North America,Research & Development,Healthcare Representative,Bachelor,12569,1,No,4,3,9,No,0,Active Employee
+EMP-1665,40,36-45 (Mid-Senior),Male,Latin America,Sales,Manager,Associate,12422,2,No,2,3,2,No,0,Active Employee
+EMP-1666,44,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,9431,3,Yes,1,3,24,No,0,Active Employee
+EMP-1667,25,18-25 (Early Career),Female,North America,Sales,Sales Executive,Bachelor,10892,2,No,3,3,2,No,0,Active Employee
+EMP-1668,40,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,2100,3,No,4,3,29,Yes,1,Low Compensation / Pay
+EMP-1669,60,56+ (Veteran),Male,Asia-Pacific,Research & Development,Healthcare Representative,Doctorate,4865,17,No,1,3,29,No,0,Active Employee
+EMP-1670,40,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Bachelor,10114,4,Yes,3,1,2,No,0,Active Employee
+EMP-1671,45,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,8462,0,No,4,3,15,No,0,Active Employee
+EMP-1672,39,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,7309,3,Yes,3,3,7,No,0,Active Employee
+EMP-1673,50,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Associate,6973,0,Yes,2,4,15,No,0,Active Employee
+EMP-1674,59,56+ (Veteran),Male,Latin America,Research & Development,Healthcare Representative,Bachelor,15206,4,No,4,4,18,No,0,Active Employee
+EMP-1675,42,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Master,13653,1,No,3,3,3,No,0,Active Employee
+EMP-1676,58,56+ (Veteran),Male,North America,Sales,Manager,Associate,12263,21,No,4,3,4,No,0,Active Employee
+EMP-1677,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,2441,2,No,2,3,3,No,0,Active Employee
+EMP-1678,36,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,2100,2,Yes,2,3,1,No,0,Active Employee
+EMP-1679,43,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,High School,4908,3,No,1,3,11,No,0,Active Employee
+EMP-1680,59,56+ (Veteran),Female,North America,Sales,Sales Executive,Bachelor,2100,1,No,3,2,7,No,0,Active Employee
+EMP-1681,19,18-25 (Early Career),Male,Asia-Pacific,Sales,Sales Representative,Master,8214,1,No,2,3,15,Yes,1,Manager / Team Conflict
+EMP-1682,38,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Associate,7896,14,No,3,3,5,No,0,Active Employee
+EMP-1683,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,8156,0,No,1,3,7,Yes,1,Lack of Career Growth
+EMP-1684,31,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,2741,1,No,4,3,3,Yes,1,Lack of Career Growth
+EMP-1685,46,46-55 (Senior),Female,Europe,Research & Development,Research Director,High School,13232,2,No,1,2,4,No,0,Active Employee
+EMP-1686,24,18-25 (Early Career),Female,North America,Sales,Manager,Master,11551,4,No,4,4,17,No,0,Active Employee
+EMP-1687,59,56+ (Veteran),Male,Europe,Research & Development,Laboratory Technician,Bachelor,3993,6,Yes,3,2,1,No,0,Active Employee
+EMP-1688,31,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Master,8580,1,No,2,3,12,No,0,Active Employee
+EMP-1689,25,18-25 (Early Career),Female,Europe,Research & Development,Research Director,Bachelor,5841,7,No,1,4,17,Yes,1,Manager / Team Conflict
+EMP-1690,29,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Bachelor,16643,11,No,3,3,8,No,0,Active Employee
+EMP-1691,45,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Bachelor,8635,3,No,2,3,4,No,0,Active Employee
+EMP-1692,40,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,11049,3,Yes,2,3,7,No,0,Active Employee
+EMP-1693,36,36-45 (Mid-Senior),Female,North America,Sales,Manager,Bachelor,10276,13,No,1,3,8,No,0,Active Employee
+EMP-1694,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,High School,12625,5,No,1,3,4,No,0,Active Employee
+EMP-1695,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Associate,2100,3,Yes,3,2,7,Yes,1,Poor Work-Life Balance
+EMP-1696,39,36-45 (Mid-Senior),Female,North America,Sales,Sales Representative,Associate,13630,11,Yes,2,3,5,No,0,Active Employee
+EMP-1697,34,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Master,11757,1,No,2,3,4,No,0,Active Employee
+EMP-1698,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,6129,1,No,4,2,6,No,0,Active Employee
+EMP-1699,40,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,10019,0,No,3,3,28,No,0,Active Employee
+EMP-1700,47,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Executive,Associate,3289,2,No,3,3,1,No,0,Active Employee
+EMP-1701,48,46-55 (Senior),Female,North America,Sales,Manager,Bachelor,8436,0,Yes,1,3,7,Yes,1,Lack of Career Growth
+EMP-1702,24,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Bachelor,10255,6,Yes,4,4,8,No,0,Active Employee
+EMP-1703,31,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,7750,2,No,2,2,10,No,0,Active Employee
+EMP-1704,42,36-45 (Mid-Senior),Female,North America,Research & Development,Healthcare Representative,High School,8545,4,No,1,4,27,Yes,1,Manager / Team Conflict
+EMP-1705,37,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Bachelor,5348,0,Yes,2,3,14,Yes,1,Lack of Career Growth
+EMP-1706,49,46-55 (Senior),Female,Europe,Research & Development,Laboratory Technician,High School,13426,4,No,3,3,1,No,0,Active Employee
+EMP-1707,44,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Master,8660,3,Yes,1,1,5,Yes,1,Poor Work-Life Balance
+EMP-1708,35,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,High School,9140,1,No,1,3,6,No,0,Active Employee
+EMP-1709,31,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,14131,4,No,2,3,1,No,0,Active Employee
+EMP-1710,46,46-55 (Senior),Male,Europe,Research & Development,Laboratory Technician,Associate,4916,1,No,3,3,6,No,0,Active Employee
+EMP-1711,38,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,7460,0,No,4,3,4,No,0,Active Employee
+EMP-1712,26,26-35 (Mid-Early),Female,Latin America,Sales,Manager,Associate,13646,8,No,3,3,15,Yes,1,Overtime & Burnout
+EMP-1713,38,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,13479,2,Yes,2,2,7,No,0,Active Employee
+EMP-1714,39,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Associate,11956,0,No,4,1,3,No,0,Active Employee
+EMP-1715,46,46-55 (Senior),Male,Europe,Sales,Manager,Bachelor,12130,0,No,3,3,4,No,0,Active Employee
+EMP-1716,36,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,8792,0,Yes,1,3,4,No,0,Active Employee
+EMP-1717,38,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Master,13872,1,No,4,3,2,Yes,1,Lack of Career Growth
+EMP-1718,42,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Associate,2900,4,Yes,4,2,9,No,0,Active Employee
+EMP-1719,31,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Master,8606,1,Yes,1,2,13,No,0,Active Employee
+EMP-1720,37,36-45 (Mid-Senior),Female,Europe,Sales,Sales Representative,Bachelor,17111,9,No,3,3,17,No,0,Active Employee
+EMP-1721,40,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,Master,12445,5,No,2,2,1,No,0,Active Employee
+EMP-1722,34,26-35 (Mid-Early),Female,North America,Sales,Manager,Master,13499,16,Yes,4,3,2,No,0,Active Employee
+EMP-1723,28,26-35 (Mid-Early),Female,Europe,Sales,Manager,High School,6685,3,Yes,1,3,10,Yes,1,Lack of Career Growth
+EMP-1724,60,56+ (Veteran),Female,Europe,Research & Development,Healthcare Representative,Bachelor,9733,3,No,4,2,2,No,0,Active Employee
+EMP-1725,42,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Associate,2628,7,Yes,1,3,19,No,0,Active Employee
+EMP-1726,48,46-55 (Senior),Female,North America,Research & Development,Laboratory Technician,Bachelor,2100,1,No,4,3,7,No,0,Active Employee
+EMP-1727,34,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Manager,Master,12565,12,No,2,3,2,No,0,Active Employee
+EMP-1728,56,56+ (Veteran),Female,Europe,Sales,Manager,High School,8490,5,No,3,2,8,No,0,Active Employee
+EMP-1729,54,46-55 (Senior),Female,North America,Research & Development,Research Director,Master,11507,6,No,1,2,14,No,0,Active Employee
+EMP-1730,29,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,10105,8,No,3,3,5,No,0,Active Employee
+EMP-1731,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Master,8611,0,No,4,3,1,No,0,Active Employee
+EMP-1732,36,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,11172,16,No,4,1,2,Yes,1,Lack of Career Growth
+EMP-1733,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Master,6795,2,No,2,3,1,No,0,Active Employee
+EMP-1734,31,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,9678,13,No,4,1,1,No,0,Active Employee
+EMP-1735,36,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Master,11522,4,No,4,3,4,No,0,Active Employee
+EMP-1736,50,46-55 (Senior),Male,North America,Sales,Sales Executive,Bachelor,15890,4,No,4,2,13,No,0,Active Employee
+EMP-1737,37,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,7756,3,No,3,2,8,No,0,Active Employee
+EMP-1738,19,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Scientist,High School,9494,1,No,2,3,16,Yes,1,Manager / Team Conflict
+EMP-1739,44,36-45 (Mid-Senior),Female,Europe,Sales,Sales Representative,Associate,7131,15,No,4,3,26,No,0,Active Employee
+EMP-1740,39,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,7185,0,Yes,2,2,3,Yes,1,Overtime & Burnout
+EMP-1741,39,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Manager,High School,17073,21,No,4,3,4,No,0,Active Employee
+EMP-1742,39,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,2100,1,Yes,4,4,15,No,0,Active Employee
+EMP-1743,33,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Master,8041,15,No,4,2,9,No,0,Active Employee
+EMP-1744,45,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Master,8637,6,No,4,2,3,No,0,Active Employee
+EMP-1745,45,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,High School,11842,6,Yes,1,3,4,No,0,Active Employee
+EMP-1746,49,46-55 (Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Associate,2100,1,No,3,4,4,No,0,Active Employee
+EMP-1747,46,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,13254,2,Yes,3,2,10,No,0,Active Employee
+EMP-1748,39,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Master,10338,4,No,3,3,29,No,0,Active Employee
+EMP-1749,58,56+ (Veteran),Female,North America,Research & Development,Healthcare Representative,Bachelor,5438,0,No,2,4,19,No,0,Active Employee
+EMP-1750,38,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Associate,8509,4,No,3,3,3,No,0,Active Employee
+EMP-1751,56,56+ (Veteran),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,16206,16,Yes,3,3,7,No,0,Active Employee
+EMP-1752,19,18-25 (Early Career),Female,North America,Research & Development,Manufacturing Director,Bachelor,3353,1,No,3,3,5,No,0,Active Employee
+EMP-1753,25,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Bachelor,7612,7,Yes,3,3,29,No,0,Active Employee
+EMP-1754,32,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Associate,3088,1,No,1,1,9,No,0,Active Employee
+EMP-1755,25,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Laboratory Technician,Associate,7236,2,Yes,4,3,9,No,0,Active Employee
+EMP-1756,37,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Master,2100,4,No,3,3,4,No,0,Active Employee
+EMP-1757,19,18-25 (Early Career),Female,North America,Research & Development,Healthcare Representative,Bachelor,6827,0,No,1,3,25,No,0,Active Employee
+EMP-1758,26,26-35 (Mid-Early),Female,Latin America,Sales,Sales Representative,Associate,9918,1,Yes,2,3,12,No,0,Active Employee
+EMP-1759,22,18-25 (Early Career),Male,Europe,Research & Development,Healthcare Representative,Bachelor,3901,3,No,1,4,6,No,0,Active Employee
+EMP-1760,51,46-55 (Senior),Female,Asia-Pacific,Sales,Sales Executive,Doctorate,8088,8,Yes,4,3,1,No,0,Active Employee
+EMP-1761,40,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Manager,Bachelor,6441,0,No,4,3,2,No,0,Active Employee
+EMP-1762,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,Doctorate,6440,2,No,1,3,7,No,0,Active Employee
+EMP-1763,22,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,High School,8304,1,Yes,3,2,7,No,0,Active Employee
+EMP-1764,34,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,11718,16,No,2,3,13,No,0,Active Employee
+EMP-1765,32,26-35 (Mid-Early),Female,Latin America,Research & Development,Healthcare Representative,Bachelor,2100,4,No,3,2,16,No,0,Active Employee
+EMP-1766,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,High School,6776,9,No,2,3,4,No,0,Active Employee
+EMP-1767,37,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Doctorate,11767,4,Yes,3,3,14,No,0,Active Employee
+EMP-1768,36,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Doctorate,11432,13,No,4,3,10,No,0,Active Employee
+EMP-1769,24,18-25 (Early Career),Female,North America,Research & Development,Laboratory Technician,Associate,2100,6,No,3,3,5,No,0,Active Employee
+EMP-1770,40,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Associate,5207,2,No,4,3,1,No,0,Active Employee
+EMP-1771,52,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Associate,6620,2,No,4,3,4,No,0,Active Employee
+EMP-1772,34,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Bachelor,10637,3,No,4,3,18,No,0,Active Employee
+EMP-1773,42,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,High School,8855,5,No,4,3,4,No,0,Active Employee
+EMP-1774,25,18-25 (Early Career),Male,North America,Research & Development,Research Scientist,High School,2100,4,No,4,2,1,Yes,1,Low Compensation / Pay
+EMP-1775,32,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,High School,15117,4,No,2,3,14,No,0,Active Employee
+EMP-1776,40,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Associate,8265,0,No,3,3,4,No,0,Active Employee
+EMP-1777,46,46-55 (Senior),Male,North America,Sales,Sales Representative,Bachelor,5250,4,No,2,2,8,No,0,Active Employee
+EMP-1778,44,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Master,17099,4,No,4,3,5,No,0,Active Employee
+EMP-1779,47,46-55 (Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Associate,10981,10,No,1,4,9,No,0,Active Employee
+EMP-1780,35,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Executive,Master,10730,2,Yes,3,3,8,No,0,Active Employee
+EMP-1781,33,26-35 (Mid-Early),Female,North America,Sales,Manager,High School,15142,15,Yes,2,1,11,No,0,Active Employee
+EMP-1782,24,18-25 (Early Career),Male,North America,Research & Development,Laboratory Technician,Associate,6800,3,No,4,2,2,No,0,Active Employee
+EMP-1783,19,18-25 (Early Career),Male,Europe,Sales,Sales Representative,Master,8245,1,Yes,4,3,5,Yes,1,Manager / Team Conflict
+EMP-1784,36,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Associate,5210,7,No,3,2,10,No,0,Active Employee
+EMP-1785,31,26-35 (Mid-Early),Male,Europe,Sales,Manager,Bachelor,9632,4,No,4,2,2,No,0,Active Employee
+EMP-1786,45,36-45 (Mid-Senior),Male,Latin America,Research & Development,Healthcare Representative,Associate,9794,4,No,4,2,5,No,0,Active Employee
+EMP-1787,45,36-45 (Mid-Senior),Male,Latin America,Human Resources,Human Resources,Bachelor,11180,4,Yes,3,3,11,No,0,Active Employee
+EMP-1788,39,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,12442,3,No,3,3,6,Yes,1,Manager / Team Conflict
+EMP-1789,25,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Bachelor,11255,4,Yes,4,2,3,No,0,Active Employee
+EMP-1790,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,9183,1,No,1,3,3,No,0,Active Employee
+EMP-1791,38,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Master,7177,4,No,2,2,6,No,0,Active Employee
+EMP-1792,32,26-35 (Mid-Early),Female,North America,Human Resources,Manager,High School,12937,7,No,4,2,21,No,0,Active Employee
+EMP-1793,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,12025,7,No,2,3,2,No,0,Active Employee
+EMP-1794,40,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Bachelor,7883,9,Yes,3,3,9,Yes,1,Poor Work-Life Balance
+EMP-1795,33,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Associate,10922,8,No,4,2,13,Yes,1,Lack of Career Growth
+EMP-1796,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Director,Associate,7667,10,No,3,3,6,No,0,Active Employee
+EMP-1797,31,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Associate,6649,8,No,2,4,7,No,0,Active Employee
+EMP-1798,25,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Executive,Master,10575,4,No,2,3,11,Yes,1,Manager / Team Conflict
+EMP-1799,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Healthcare Representative,High School,9030,16,No,1,3,5,No,0,Active Employee
+EMP-1800,25,18-25 (Early Career),Male,North America,Research & Development,Research Director,Master,5383,6,Yes,4,3,10,Yes,1,Lack of Career Growth
+EMP-1801,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Scientist,Master,7925,4,Yes,1,3,3,No,0,Active Employee
+EMP-1802,49,46-55 (Senior),Male,Europe,Human Resources,Human Resources,Bachelor,7829,10,No,3,2,2,No,0,Active Employee
+EMP-1803,19,18-25 (Early Career),Female,North America,Sales,Manager,Master,6926,1,No,4,2,16,No,0,Active Employee
+EMP-1804,30,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Associate,14637,1,No,4,3,12,No,0,Active Employee
+EMP-1805,32,26-35 (Mid-Early),Male,Latin America,Human Resources,Manager,High School,3659,14,No,1,3,9,No,0,Active Employee
+EMP-1806,43,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Associate,5205,7,No,3,3,4,No,0,Active Employee
+EMP-1807,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,15655,2,Yes,3,4,2,Yes,1,Lack of Career Growth
+EMP-1808,36,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,Associate,5192,8,No,2,1,13,Yes,1,Manager / Team Conflict
+EMP-1809,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,11585,3,Yes,4,2,1,Yes,1,Overtime & Burnout
+EMP-1810,32,26-35 (Mid-Early),Female,Latin America,Sales,Manager,Doctorate,11619,2,Yes,3,2,1,No,0,Active Employee
+EMP-1811,47,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,8676,4,No,4,2,2,No,0,Active Employee
+EMP-1812,24,18-25 (Early Career),Male,North America,Sales,Sales Representative,Master,2100,0,No,4,3,11,Yes,1,Lack of Career Growth
+EMP-1813,28,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,High School,7115,10,No,3,3,18,No,0,Active Employee
+EMP-1814,45,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Manager,Master,8439,5,No,2,3,2,No,0,Active Employee
+EMP-1815,55,46-55 (Senior),Female,North America,Sales,Sales Representative,Associate,11667,13,No,3,4,5,No,0,Active Employee
+EMP-1816,38,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Manager,Master,6199,4,Yes,4,3,2,Yes,1,Lack of Career Growth
+EMP-1817,24,18-25 (Early Career),Female,Latin America,Research & Development,Research Director,Master,10930,5,No,4,3,5,No,0,Active Employee
+EMP-1818,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,8434,13,Yes,3,3,5,Yes,1,Lack of Career Growth
+EMP-1819,26,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,9555,1,No,2,4,29,No,0,Active Employee
+EMP-1820,31,26-35 (Mid-Early),Female,Europe,Sales,Sales Representative,Doctorate,5527,2,No,3,3,5,No,0,Active Employee
+EMP-1821,46,46-55 (Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,10464,1,No,4,3,1,Yes,1,Relocation / Personal
+EMP-1822,29,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Scientist,High School,3198,11,No,3,3,28,No,0,Active Employee
+EMP-1823,49,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Master,3172,6,No,4,3,5,No,0,Active Employee
+EMP-1824,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Master,9896,7,No,4,4,3,No,0,Active Employee
+EMP-1825,45,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,High School,6998,6,No,3,3,4,No,0,Active Employee
+EMP-1826,38,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Director,High School,4828,4,No,3,2,1,No,0,Active Employee
+EMP-1827,38,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,9639,5,No,3,1,12,No,0,Active Employee
+EMP-1828,26,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,5791,7,No,4,3,1,No,0,Active Employee
+EMP-1829,30,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,14528,11,No,4,1,6,No,0,Active Employee
+EMP-1830,40,36-45 (Mid-Senior),Female,North America,Research & Development,Healthcare Representative,High School,7235,11,Yes,3,3,6,No,0,Active Employee
+EMP-1831,54,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Associate,10084,11,Yes,3,3,4,No,0,Active Employee
+EMP-1832,60,56+ (Veteran),Female,North America,Sales,Sales Executive,Bachelor,11843,2,Yes,4,2,5,Yes,1,Poor Work-Life Balance
+EMP-1833,46,46-55 (Senior),Female,North America,Research & Development,Research Director,Doctorate,2100,5,Yes,4,3,5,No,0,Active Employee
+EMP-1834,19,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,9239,1,No,3,3,7,No,0,Active Employee
+EMP-1835,33,26-35 (Mid-Early),Male,North America,Sales,Manager,Bachelor,7134,11,No,2,2,29,Yes,1,Manager / Team Conflict
+EMP-1836,52,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,6117,5,No,1,1,6,Yes,1,Manager / Team Conflict
+EMP-1837,24,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Master,12351,6,No,4,3,4,Yes,1,Low Compensation / Pay
+EMP-1838,19,18-25 (Early Career),Female,Europe,Sales,Manager,Bachelor,4100,1,Yes,1,4,4,Yes,1,Low Compensation / Pay
+EMP-1839,44,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Representative,Bachelor,3256,4,No,1,3,13,No,0,Active Employee
+EMP-1840,36,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,16685,12,No,4,2,29,No,0,Active Employee
+EMP-1841,38,36-45 (Mid-Senior),Male,North America,Sales,Manager,Master,8514,3,No,2,2,12,No,0,Active Employee
+EMP-1842,40,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Bachelor,2100,0,Yes,2,3,12,No,0,Active Employee
+EMP-1843,51,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,10245,0,No,4,3,1,No,0,Active Employee
+EMP-1844,28,26-35 (Mid-Early),Female,Europe,Sales,Sales Executive,Associate,8916,3,No,4,3,17,Yes,1,Manager / Team Conflict
+EMP-1845,28,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,High School,5442,0,No,2,4,5,No,0,Active Employee
+EMP-1846,37,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,9417,0,No,1,3,2,No,0,Active Employee
+EMP-1847,44,36-45 (Mid-Senior),Male,Latin America,Human Resources,Manager,Bachelor,12983,15,Yes,1,3,29,No,0,Active Employee
+EMP-1848,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Associate,8389,6,Yes,3,4,1,No,0,Active Employee
+EMP-1849,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,2482,2,No,3,2,10,No,0,Active Employee
+EMP-1850,28,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Master,9608,2,No,3,3,8,No,0,Active Employee
+EMP-1851,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,2450,7,No,4,2,4,No,0,Active Employee
+EMP-1852,40,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,13473,11,No,1,3,4,Yes,1,Lack of Career Growth
+EMP-1853,33,26-35 (Mid-Early),Female,North America,Sales,Manager,Master,7012,15,No,4,3,15,No,0,Active Employee
+EMP-1854,53,46-55 (Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,14018,15,Yes,3,3,22,No,0,Active Employee
+EMP-1855,20,18-25 (Early Career),Female,Europe,Research & Development,Laboratory Technician,High School,5005,0,No,3,3,17,No,0,Active Employee
+EMP-1856,39,36-45 (Mid-Senior),Male,Europe,Sales,Sales Executive,Master,8700,3,Yes,4,3,15,Yes,1,Low Compensation / Pay
+EMP-1857,53,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Director,High School,12434,15,Yes,4,3,4,No,0,Active Employee
+EMP-1858,45,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,12258,0,No,3,3,21,No,0,Active Employee
+EMP-1859,30,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Healthcare Representative,Associate,8748,12,Yes,2,1,11,No,0,Active Employee
+EMP-1860,36,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Associate,5218,1,No,1,3,4,Yes,1,Manager / Team Conflict
+EMP-1861,36,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,19213,17,No,4,3,4,No,0,Active Employee
+EMP-1862,38,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Bachelor,9153,8,Yes,1,3,5,Yes,1,Manager / Team Conflict
+EMP-1863,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,7744,2,No,4,3,15,No,0,Active Employee
+EMP-1864,23,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Manufacturing Director,High School,2100,5,No,1,3,2,No,0,Active Employee
+EMP-1865,37,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Bachelor,6643,2,No,4,4,3,No,0,Active Employee
+EMP-1866,37,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Doctorate,10216,5,No,2,3,9,Yes,1,Lack of Career Growth
+EMP-1867,29,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,13544,0,No,2,3,2,No,0,Active Employee
+EMP-1868,39,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Associate,13255,4,No,4,4,15,No,0,Active Employee
+EMP-1869,27,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Associate,4688,9,No,1,1,1,Yes,1,Lack of Career Growth
+EMP-1870,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Master,13511,2,Yes,4,3,1,No,0,Active Employee
+EMP-1871,48,46-55 (Senior),Female,Europe,Sales,Manager,Master,12059,4,No,4,2,1,No,0,Active Employee
+EMP-1872,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,12856,8,No,3,3,19,No,0,Active Employee
+EMP-1873,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Bachelor,11387,3,No,1,3,29,No,0,Active Employee
+EMP-1874,40,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Director,High School,4065,0,No,4,2,2,No,0,Active Employee
+EMP-1875,29,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Bachelor,12063,3,No,4,3,4,No,0,Active Employee
+EMP-1876,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,13655,12,Yes,1,3,6,No,0,Active Employee
+EMP-1877,31,26-35 (Mid-Early),Female,Latin America,Research & Development,Manufacturing Director,Associate,15107,13,No,4,3,2,No,0,Active Employee
+EMP-1878,37,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Scientist,Doctorate,6836,3,No,3,3,25,No,0,Active Employee
+EMP-1879,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,3604,0,No,4,4,6,No,0,Active Employee
+EMP-1880,19,18-25 (Early Career),Male,North America,Research & Development,Manufacturing Director,High School,6806,1,No,1,2,29,No,0,Active Employee
+EMP-1881,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,High School,18459,16,No,2,4,23,No,0,Active Employee
+EMP-1882,40,36-45 (Mid-Senior),Male,North America,Sales,Manager,High School,15703,22,No,4,1,1,No,0,Active Employee
+EMP-1883,42,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,13685,9,No,4,3,23,No,0,Active Employee
+EMP-1884,25,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Director,Master,5200,7,Yes,1,3,17,No,0,Active Employee
+EMP-1885,32,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Bachelor,11109,3,No,1,2,13,Yes,1,Lack of Career Growth
+EMP-1886,19,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,2100,1,No,1,2,8,No,0,Active Employee
+EMP-1887,33,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Bachelor,11708,6,Yes,2,3,7,No,0,Active Employee
+EMP-1888,34,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Master,7801,1,No,2,2,3,No,0,Active Employee
+EMP-1889,46,46-55 (Senior),Female,Europe,Sales,Sales Representative,Bachelor,7506,0,No,3,3,4,No,0,Active Employee
+EMP-1890,45,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Scientist,Associate,3948,1,No,3,3,1,No,0,Active Employee
+EMP-1891,33,26-35 (Mid-Early),Male,Latin America,Sales,Sales Executive,Bachelor,10248,6,No,4,3,15,No,0,Active Employee
+EMP-1892,33,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,High School,7775,7,No,3,3,29,Yes,1,Lack of Career Growth
+EMP-1893,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,High School,10691,9,No,3,1,3,Yes,1,Lack of Career Growth
+EMP-1894,44,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Master,3617,2,No,4,3,4,No,0,Active Employee
+EMP-1895,53,46-55 (Senior),Male,North America,Research & Development,Research Director,Master,4768,3,No,4,3,25,No,0,Active Employee
+EMP-1896,49,46-55 (Senior),Female,North America,Sales,Sales Representative,Master,6671,2,No,3,4,4,No,0,Active Employee
+EMP-1897,42,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Bachelor,4318,1,No,4,2,1,No,0,Active Employee
+EMP-1898,37,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,9645,6,Yes,1,2,3,No,0,Active Employee
+EMP-1899,39,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Master,2100,5,No,4,2,15,No,0,Active Employee
+EMP-1900,32,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,7321,6,No,1,3,5,No,0,Active Employee
+EMP-1901,38,36-45 (Mid-Senior),Male,North America,Sales,Manager,High School,13377,8,No,3,3,6,No,0,Active Employee
+EMP-1902,44,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,6686,1,No,4,3,18,No,0,Active Employee
+EMP-1903,38,36-45 (Mid-Senior),Female,North America,Sales,Manager,Doctorate,18686,6,No,3,3,1,No,0,Active Employee
+EMP-1904,34,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Bachelor,4928,4,Yes,4,3,3,Yes,1,Lack of Career Growth
+EMP-1905,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Doctorate,7402,0,Yes,4,4,1,Yes,1,Low Compensation / Pay
+EMP-1906,42,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,11522,0,No,2,3,29,No,0,Active Employee
+EMP-1907,33,26-35 (Mid-Early),Female,Europe,Human Resources,Human Resources,Bachelor,7453,0,No,3,2,24,Yes,1,Relocation / Personal
+EMP-1908,37,36-45 (Mid-Senior),Female,North America,Sales,Manager,Master,9052,6,Yes,4,3,29,Yes,1,Overtime & Burnout
+EMP-1909,36,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Doctorate,6981,4,Yes,4,3,9,Yes,1,Lack of Career Growth
+EMP-1910,43,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Bachelor,14460,20,Yes,4,3,11,No,0,Active Employee
+EMP-1911,36,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,Master,10863,14,No,4,1,10,Yes,1,Lack of Career Growth
+EMP-1912,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,5024,7,Yes,4,3,17,No,0,Active Employee
+EMP-1913,40,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Associate,6514,6,No,2,3,7,No,0,Active Employee
+EMP-1914,50,46-55 (Senior),Male,North America,Sales,Sales Representative,Bachelor,5658,0,No,1,3,4,No,0,Active Employee
+EMP-1915,37,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Master,13554,13,No,4,3,1,No,0,Active Employee
+EMP-1916,42,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Master,3687,1,No,4,3,19,No,0,Active Employee
+EMP-1917,39,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,2100,2,No,1,2,8,No,0,Active Employee
+EMP-1918,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Healthcare Representative,Associate,7997,0,Yes,3,3,5,No,0,Active Employee
+EMP-1919,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,2100,4,No,3,2,1,No,0,Active Employee
+EMP-1920,19,18-25 (Early Career),Male,Latin America,Research & Development,Healthcare Representative,Associate,5989,1,No,4,2,2,Yes,1,Overtime & Burnout
+EMP-1921,50,46-55 (Senior),Male,Europe,Human Resources,Human Resources,Bachelor,9187,10,No,2,2,12,No,0,Active Employee
+EMP-1922,27,26-35 (Mid-Early),Male,Asia-Pacific,Human Resources,Human Resources,Associate,4828,5,No,4,3,4,No,0,Active Employee
+EMP-1923,24,18-25 (Early Career),Male,North America,Sales,Sales Executive,Master,5322,6,Yes,1,3,3,Yes,1,Lack of Career Growth
+EMP-1924,54,46-55 (Senior),Male,North America,Research & Development,Research Director,Bachelor,12750,16,No,3,3,7,No,0,Active Employee
+EMP-1925,26,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Bachelor,15596,8,Yes,4,3,29,Yes,1,Overtime & Burnout
+EMP-1926,44,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,12588,14,Yes,4,3,29,No,0,Active Employee
+EMP-1927,32,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,8906,5,No,4,2,1,Yes,1,Lack of Career Growth
+EMP-1928,39,36-45 (Mid-Senior),Female,North America,Sales,Sales Representative,Bachelor,7145,12,No,1,2,10,No,0,Active Employee
+EMP-1929,30,26-35 (Mid-Early),Female,Europe,Research & Development,Manufacturing Director,Bachelor,11585,3,No,4,3,21,No,0,Active Employee
+EMP-1930,21,18-25 (Early Career),Male,North America,Sales,Sales Representative,Bachelor,11947,3,Yes,4,4,13,No,0,Active Employee
+EMP-1931,42,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,9050,3,Yes,1,3,6,No,0,Active Employee
+EMP-1932,19,18-25 (Early Career),Female,Europe,Research & Development,Manufacturing Director,Bachelor,4271,1,No,4,3,3,Yes,1,Low Compensation / Pay
+EMP-1933,48,46-55 (Senior),Male,Latin America,Research & Development,Laboratory Technician,Master,9668,8,No,3,3,5,No,0,Active Employee
+EMP-1934,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Bachelor,5400,2,Yes,1,2,17,Yes,1,Poor Work-Life Balance
+EMP-1935,27,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,2100,7,No,3,2,4,No,0,Active Employee
+EMP-1936,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,12704,8,No,3,3,25,No,0,Active Employee
+EMP-1937,38,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,6076,9,No,4,3,3,No,0,Active Employee
+EMP-1938,30,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Manager,Bachelor,3914,9,Yes,4,2,29,No,0,Active Employee
+EMP-1939,34,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Master,2222,0,No,1,2,15,No,0,Active Employee
+EMP-1940,28,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Bachelor,6297,5,Yes,1,2,13,No,0,Active Employee
+EMP-1941,37,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Associate,4706,1,No,2,3,8,No,0,Active Employee
+EMP-1942,41,36-45 (Mid-Senior),Female,Europe,Human Resources,Manager,Master,2903,7,No,3,2,21,No,0,Active Employee
+EMP-1943,45,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,8778,1,No,1,3,5,No,0,Active Employee
+EMP-1944,35,26-35 (Mid-Early),Male,Europe,Sales,Manager,Master,10164,6,Yes,2,3,5,Yes,1,Manager / Team Conflict
+EMP-1945,39,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,High School,3795,3,No,4,3,11,No,0,Active Employee
+EMP-1946,36,36-45 (Mid-Senior),Female,Asia-Pacific,Human Resources,Manager,Master,10171,4,No,3,3,1,No,0,Active Employee
+EMP-1947,35,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Associate,2100,5,No,1,1,1,No,0,Active Employee
+EMP-1948,53,46-55 (Senior),Male,North America,Human Resources,Human Resources,Associate,5040,12,No,2,2,15,No,0,Active Employee
+EMP-1949,26,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,2100,8,No,2,2,18,No,0,Active Employee
+EMP-1950,38,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,High School,7540,4,Yes,3,3,7,No,0,Active Employee
+EMP-1951,45,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Doctorate,11387,9,Yes,4,3,12,No,0,Active Employee
+EMP-1952,34,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Master,11243,3,No,3,3,3,No,0,Active Employee
+EMP-1953,33,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Executive,Associate,5669,0,No,3,3,7,No,0,Active Employee
+EMP-1954,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Master,13075,12,No,3,3,14,No,0,Active Employee
+EMP-1955,49,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,Master,5348,3,No,4,3,10,No,0,Active Employee
+EMP-1956,29,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,Bachelor,2100,10,No,4,3,4,No,0,Active Employee
+EMP-1957,37,36-45 (Mid-Senior),Female,Europe,Sales,Manager,Master,6901,10,No,2,2,16,No,0,Active Employee
+EMP-1958,32,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,High School,2100,8,No,3,3,29,Yes,1,Low Compensation / Pay
+EMP-1959,51,46-55 (Senior),Female,North America,Research & Development,Laboratory Technician,Associate,5716,4,No,4,3,29,No,0,Active Employee
+EMP-1960,41,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,High School,6616,3,No,1,3,21,Yes,1,Lack of Career Growth
+EMP-1961,42,36-45 (Mid-Senior),Female,Europe,Sales,Sales Representative,Master,6543,2,Yes,4,1,27,Yes,1,Overtime & Burnout
+EMP-1962,33,26-35 (Mid-Early),Male,Latin America,Sales,Manager,Bachelor,7660,8,Yes,4,3,17,No,0,Active Employee
+EMP-1963,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,High School,14982,1,Yes,2,3,5,No,0,Active Employee
+EMP-1964,49,46-55 (Senior),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,4816,5,No,2,2,22,No,0,Active Employee
+EMP-1965,44,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Representative,Doctorate,8391,5,Yes,3,2,1,No,0,Active Employee
+EMP-1966,48,46-55 (Senior),Female,North America,Research & Development,Laboratory Technician,Bachelor,4741,15,No,3,3,2,No,0,Active Employee
+EMP-1967,45,36-45 (Mid-Senior),Male,Latin America,Human Resources,Human Resources,Bachelor,2247,1,No,4,3,16,No,0,Active Employee
+EMP-1968,25,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Associate,4802,0,No,4,2,1,No,0,Active Employee
+EMP-1969,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,13069,11,Yes,4,4,1,Yes,1,Lack of Career Growth
+EMP-1970,19,18-25 (Early Career),Male,Europe,Research & Development,Research Scientist,Master,7977,1,No,1,2,8,Yes,1,Lack of Career Growth
+EMP-1971,47,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Associate,2100,8,No,2,3,3,No,0,Active Employee
+EMP-1972,37,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Master,9833,9,Yes,1,1,4,Yes,1,Overtime & Burnout
+EMP-1973,27,26-35 (Mid-Early),Female,Europe,Research & Development,Healthcare Representative,Associate,12718,5,No,3,4,1,No,0,Active Employee
+EMP-1974,44,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,11458,6,No,4,2,4,No,0,Active Employee
+EMP-1975,33,26-35 (Mid-Early),Female,Europe,Sales,Sales Executive,Master,14188,15,No,2,2,8,No,0,Active Employee
+EMP-1976,27,26-35 (Mid-Early),Male,Europe,Sales,Manager,Bachelor,6033,5,No,3,4,9,No,0,Active Employee
+EMP-1977,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,High School,6096,4,Yes,2,4,13,No,0,Active Employee
+EMP-1978,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,13179,8,Yes,2,1,6,No,0,Active Employee
+EMP-1979,25,18-25 (Early Career),Male,Europe,Research & Development,Laboratory Technician,Master,12503,7,No,1,3,5,No,0,Active Employee
+EMP-1980,32,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,18256,2,No,2,2,1,No,0,Active Employee
+EMP-1981,25,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Associate,5319,1,No,1,3,29,No,0,Active Employee
+EMP-1982,47,46-55 (Senior),Female,North America,Research & Development,Research Scientist,Bachelor,5757,1,No,1,3,5,No,0,Active Employee
+EMP-1983,34,26-35 (Mid-Early),Male,Latin America,Sales,Sales Executive,Associate,11941,4,Yes,3,1,4,Yes,1,Poor Work-Life Balance
+EMP-1984,23,18-25 (Early Career),Male,North America,Sales,Sales Representative,Master,8616,5,No,3,4,25,No,0,Active Employee
+EMP-1985,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Associate,17475,4,No,3,3,4,No,0,Active Employee
+EMP-1986,23,18-25 (Early Career),Female,North America,Research & Development,Healthcare Representative,Master,9362,3,No,3,1,2,No,0,Active Employee
+EMP-1987,27,26-35 (Mid-Early),Male,Latin America,Sales,Sales Executive,High School,6208,9,No,4,3,4,Yes,1,Lack of Career Growth
+EMP-1988,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Master,10294,0,No,4,3,3,No,0,Active Employee
+EMP-1989,39,36-45 (Mid-Senior),Female,North America,Research & Development,Laboratory Technician,High School,11782,6,No,3,3,8,No,0,Active Employee
+EMP-1990,37,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,High School,8066,1,No,3,3,4,No,0,Active Employee
+EMP-1991,29,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,16080,11,No,3,3,5,No,0,Active Employee
+EMP-1992,21,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Bachelor,6633,3,Yes,4,2,3,Yes,1,Overtime & Burnout
+EMP-1993,54,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,7635,2,No,2,3,5,No,0,Active Employee
+EMP-1994,30,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,6572,4,No,4,3,14,No,0,Active Employee
+EMP-1995,32,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,3383,6,No,3,3,10,Yes,1,Low Compensation / Pay
+EMP-1996,32,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Bachelor,3590,5,No,4,2,6,Yes,1,Low Compensation / Pay
+EMP-1997,30,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Bachelor,14031,0,No,1,3,29,No,0,Active Employee
+EMP-1998,36,36-45 (Mid-Senior),Female,Europe,Sales,Sales Representative,Bachelor,13810,13,Yes,3,3,16,No,0,Active Employee
+EMP-1999,37,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Bachelor,11322,17,No,2,2,18,Yes,1,Lack of Career Growth
+EMP-2000,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Associate,7297,3,Yes,1,3,8,No,0,Active Employee
+EMP-2001,27,26-35 (Mid-Early),Female,North America,Sales,Manager,Doctorate,5929,1,No,3,3,3,Yes,1,Lack of Career Growth
+EMP-2002,43,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,6176,12,Yes,2,3,16,Yes,1,Manager / Team Conflict
+EMP-2003,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,4495,5,No,3,3,3,No,0,Active Employee
+EMP-2004,43,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Bachelor,14900,6,No,1,4,5,No,0,Active Employee
+EMP-2005,30,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,11049,1,Yes,2,2,5,No,0,Active Employee
+EMP-2006,45,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,High School,15339,6,No,1,4,2,No,0,Active Employee
+EMP-2007,33,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Master,2100,2,Yes,3,3,2,No,0,Active Employee
+EMP-2008,39,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Master,13530,7,No,1,3,5,No,0,Active Employee
+EMP-2009,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,14623,4,No,3,3,10,No,0,Active Employee
+EMP-2010,32,26-35 (Mid-Early),Male,Europe,Sales,Manager,High School,16239,5,No,4,3,5,No,0,Active Employee
+EMP-2011,37,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Associate,2100,0,No,4,4,21,No,0,Active Employee
+EMP-2012,44,36-45 (Mid-Senior),Male,Europe,Sales,Sales Representative,Bachelor,11631,18,No,4,3,15,No,0,Active Employee
+EMP-2013,47,46-55 (Senior),Male,Europe,Research & Development,Research Director,Bachelor,16474,29,No,3,3,15,No,0,Active Employee
+EMP-2014,35,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Master,11691,2,No,4,3,25,Yes,1,Manager / Team Conflict
+EMP-2015,39,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,2100,0,No,4,2,3,No,0,Active Employee
+EMP-2016,44,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Master,14142,5,Yes,2,2,5,Yes,1,Overtime & Burnout
+EMP-2017,39,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,High School,4579,2,No,3,3,3,Yes,1,Lack of Career Growth
+EMP-2018,49,46-55 (Senior),Female,North America,Research & Development,Research Scientist,Master,6410,0,No,2,3,7,Yes,1,Manager / Team Conflict
+EMP-2019,43,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Master,10110,3,No,4,3,29,Yes,1,Lack of Career Growth
+EMP-2020,25,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Scientist,Master,10920,7,No,4,1,1,No,0,Active Employee
+EMP-2021,30,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,High School,5627,2,Yes,3,2,3,No,0,Active Employee
+EMP-2022,51,46-55 (Senior),Female,Asia-Pacific,Sales,Manager,Associate,2100,0,No,1,2,20,Yes,1,Lack of Career Growth
+EMP-2023,51,46-55 (Senior),Female,Latin America,Research & Development,Research Scientist,Master,2180,4,No,1,3,3,Yes,1,Low Compensation / Pay
+EMP-2024,38,36-45 (Mid-Senior),Female,North America,Research & Development,Laboratory Technician,Master,5810,1,No,3,2,3,No,0,Active Employee
+EMP-2025,26,26-35 (Mid-Early),Male,Europe,Research & Development,Healthcare Representative,Master,4899,8,No,4,2,9,No,0,Active Employee
+EMP-2026,40,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Associate,19999,15,Yes,2,3,2,No,0,Active Employee
+EMP-2027,35,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,High School,2673,3,Yes,3,3,21,No,0,Active Employee
+EMP-2028,43,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Master,5429,4,No,4,1,18,No,0,Active Employee
+EMP-2029,51,46-55 (Senior),Male,North America,Sales,Sales Representative,Bachelor,13096,17,Yes,1,3,13,No,0,Active Employee
+EMP-2030,21,18-25 (Early Career),Female,North America,Research & Development,Research Director,High School,12291,3,No,1,3,13,No,0,Active Employee
+EMP-2031,35,26-35 (Mid-Early),Female,North America,Sales,Manager,Master,8457,0,No,2,2,18,No,0,Active Employee
+EMP-2032,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,4060,2,No,4,1,14,No,0,Active Employee
+EMP-2033,34,26-35 (Mid-Early),Female,Asia-Pacific,Human Resources,Human Resources,Master,11606,6,No,3,1,13,Yes,1,Lack of Career Growth
+EMP-2034,45,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,10250,5,Yes,2,2,1,No,0,Active Employee
+EMP-2035,50,46-55 (Senior),Male,Europe,Research & Development,Laboratory Technician,High School,6130,6,No,4,4,5,No,0,Active Employee
+EMP-2036,38,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Bachelor,7412,0,No,3,4,6,No,0,Active Employee
+EMP-2037,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,2100,0,Yes,1,3,16,No,0,Active Employee
+EMP-2038,30,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Associate,2100,0,Yes,3,2,2,Yes,1,Overtime & Burnout
+EMP-2039,26,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Bachelor,13411,1,No,3,3,5,No,0,Active Employee
+EMP-2040,54,46-55 (Senior),Female,Asia-Pacific,Sales,Sales Representative,Associate,2100,1,No,2,3,3,No,0,Active Employee
+EMP-2041,26,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,2710,3,No,1,4,12,Yes,1,Lack of Career Growth
+EMP-2042,42,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,14422,22,No,4,3,29,No,0,Active Employee
+EMP-2043,34,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,7828,0,No,3,2,4,No,0,Active Employee
+EMP-2044,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,6877,0,Yes,3,3,2,No,0,Active Employee
+EMP-2045,25,18-25 (Early Career),Male,North America,Research & Development,Research Scientist,Bachelor,11375,3,No,4,3,4,Yes,1,Overtime & Burnout
+EMP-2046,19,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,16760,1,No,1,2,10,No,0,Active Employee
+EMP-2047,45,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,6944,7,No,3,3,11,No,0,Active Employee
+EMP-2048,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,7076,0,No,4,4,19,No,0,Active Employee
+EMP-2049,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,Bachelor,9902,9,No,2,4,19,Yes,1,Lack of Career Growth
+EMP-2050,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,5423,4,No,4,3,16,No,0,Active Employee
+EMP-2051,34,26-35 (Mid-Early),Male,Latin America,Research & Development,Manufacturing Director,High School,10871,1,Yes,3,3,29,No,0,Active Employee
+EMP-2052,51,46-55 (Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,10771,2,No,3,3,4,No,0,Active Employee
+EMP-2053,25,18-25 (Early Career),Female,North America,Research & Development,Healthcare Representative,Master,9116,7,No,4,2,1,No,0,Active Employee
+EMP-2054,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Master,11173,2,No,4,2,17,No,0,Active Employee
+EMP-2055,28,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Master,10310,2,No,1,3,14,No,0,Active Employee
+EMP-2056,51,46-55 (Senior),Male,Europe,Sales,Manager,Associate,14255,19,Yes,1,3,13,No,0,Active Employee
+EMP-2057,44,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Associate,3321,0,No,4,3,1,No,0,Active Employee
+EMP-2058,35,26-35 (Mid-Early),Male,Europe,Sales,Manager,Bachelor,7154,14,No,3,3,11,No,0,Active Employee
+EMP-2059,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,High School,14938,13,Yes,1,1,9,No,0,Active Employee
+EMP-2060,32,26-35 (Mid-Early),Male,North America,Human Resources,Manager,Bachelor,12723,7,No,3,3,15,No,0,Active Employee
+EMP-2061,19,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Associate,4858,1,No,1,2,5,Yes,1,Lack of Career Growth
+EMP-2062,31,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,9848,0,Yes,4,3,7,No,0,Active Employee
+EMP-2063,40,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Master,9198,4,No,4,3,11,No,0,Active Employee
+EMP-2064,24,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,9640,6,No,2,3,14,No,0,Active Employee
+EMP-2065,60,56+ (Veteran),Female,Europe,Research & Development,Healthcare Representative,High School,11816,9,Yes,1,3,1,No,0,Active Employee
+EMP-2066,29,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,High School,15696,6,No,1,3,1,No,0,Active Employee
+EMP-2067,36,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Associate,2100,0,No,3,2,7,No,0,Active Employee
+EMP-2068,19,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Master,3035,1,Yes,4,3,3,No,0,Active Employee
+EMP-2069,37,36-45 (Mid-Senior),Female,North America,Sales,Manager,Associate,5808,12,No,3,3,10,Yes,1,Relocation / Personal
+EMP-2070,25,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,Bachelor,2280,1,No,4,2,18,No,0,Active Employee
+EMP-2071,34,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,3046,3,Yes,3,4,22,No,0,Active Employee
+EMP-2072,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,High School,11698,8,No,4,3,4,No,0,Active Employee
+EMP-2073,32,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Master,7311,2,No,3,4,13,Yes,1,Low Compensation / Pay
+EMP-2074,28,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,12196,3,No,3,3,11,No,0,Active Employee
+EMP-2075,50,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Bachelor,6564,1,No,2,3,9,No,0,Active Employee
+EMP-2076,58,56+ (Veteran),Male,North America,Research & Development,Laboratory Technician,Bachelor,9759,2,Yes,4,3,3,No,0,Active Employee
+EMP-2077,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Scientist,Bachelor,9386,1,No,3,2,6,No,0,Active Employee
+EMP-2078,25,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Executive,Bachelor,2100,0,Yes,3,1,6,Yes,1,Poor Work-Life Balance
+EMP-2079,43,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,9224,6,Yes,1,3,2,Yes,1,Lack of Career Growth
+EMP-2080,41,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,9665,4,No,3,3,11,No,0,Active Employee
+EMP-2081,34,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,9219,0,No,2,1,17,Yes,1,Manager / Team Conflict
+EMP-2082,20,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Associate,10214,2,No,2,3,1,No,0,Active Employee
+EMP-2083,36,36-45 (Mid-Senior),Female,Latin America,Research & Development,Laboratory Technician,Bachelor,14878,2,No,1,3,21,No,0,Active Employee
+EMP-2084,40,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,8635,0,No,1,3,10,No,0,Active Employee
+EMP-2085,30,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,High School,9138,5,No,1,3,1,No,0,Active Employee
+EMP-2086,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Master,3298,3,No,2,3,10,Yes,1,Low Compensation / Pay
+EMP-2087,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Laboratory Technician,Bachelor,2100,2,No,3,2,5,No,0,Active Employee
+EMP-2088,20,18-25 (Early Career),Male,North America,Human Resources,Human Resources,Associate,9242,2,No,1,3,9,Yes,1,Lack of Career Growth
+EMP-2089,29,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,10220,5,Yes,4,3,2,Yes,1,Poor Work-Life Balance
+EMP-2090,20,18-25 (Early Career),Female,North America,Research & Development,Laboratory Technician,Master,3493,1,No,4,4,28,No,0,Active Employee
+EMP-2091,59,56+ (Veteran),Male,North America,Research & Development,Research Scientist,Master,15488,4,No,4,1,8,No,0,Active Employee
+EMP-2092,37,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,9684,4,Yes,3,4,5,No,0,Active Employee
+EMP-2093,36,36-45 (Mid-Senior),Female,North America,Human Resources,Human Resources,Master,11264,18,No,3,3,14,No,0,Active Employee
+EMP-2094,19,18-25 (Early Career),Female,Latin America,Research & Development,Manufacturing Director,Bachelor,3951,1,No,2,2,5,No,0,Active Employee
+EMP-2095,40,36-45 (Mid-Senior),Male,Europe,Human Resources,Manager,High School,14682,6,Yes,2,3,1,Yes,1,Lack of Career Growth
+EMP-2096,19,18-25 (Early Career),Male,Europe,Human Resources,Human Resources,Bachelor,3489,1,Yes,2,2,5,Yes,1,Overtime & Burnout
+EMP-2097,47,46-55 (Senior),Female,Asia-Pacific,Sales,Sales Executive,Bachelor,2100,7,No,3,3,2,No,0,Active Employee
+EMP-2098,31,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Master,2100,2,Yes,3,2,12,No,0,Active Employee
+EMP-2099,55,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,7385,2,No,1,3,12,Yes,1,Manager / Team Conflict
+EMP-2100,37,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,High School,9295,13,Yes,4,3,1,No,0,Active Employee
+EMP-2101,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,17822,3,Yes,4,4,11,No,0,Active Employee
+EMP-2102,31,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,6719,13,No,1,3,2,No,0,Active Employee
+EMP-2103,32,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Associate,8280,5,No,3,3,2,No,0,Active Employee
+EMP-2104,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,High School,14102,1,No,1,2,3,No,0,Active Employee
+EMP-2105,19,18-25 (Early Career),Male,Europe,Research & Development,Research Director,Master,9903,1,No,2,3,6,Yes,1,Lack of Career Growth
+EMP-2106,36,36-45 (Mid-Senior),Male,Latin America,Research & Development,Healthcare Representative,Associate,5681,5,Yes,4,3,9,No,0,Active Employee
+EMP-2107,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,Bachelor,12530,8,No,1,3,18,No,0,Active Employee
+EMP-2108,44,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Master,12439,6,No,2,2,4,No,0,Active Employee
+EMP-2109,34,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Master,9619,5,No,3,3,2,No,0,Active Employee
+EMP-2110,38,36-45 (Mid-Senior),Male,North America,Human Resources,Manager,Bachelor,7925,8,No,1,2,3,No,0,Active Employee
+EMP-2111,41,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Scientist,Associate,12302,0,Yes,4,3,10,No,0,Active Employee
+EMP-2112,19,18-25 (Early Career),Male,North America,Sales,Sales Executive,Bachelor,8706,1,No,3,3,12,No,0,Active Employee
+EMP-2113,46,46-55 (Senior),Male,North America,Sales,Sales Representative,Bachelor,6149,0,Yes,3,3,8,Yes,1,Lack of Career Growth
+EMP-2114,52,46-55 (Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,6035,1,No,1,2,1,No,0,Active Employee
+EMP-2115,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,16006,4,Yes,3,3,3,No,0,Active Employee
+EMP-2116,51,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,2223,0,Yes,1,3,2,No,0,Active Employee
+EMP-2117,35,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Master,19999,17,No,4,2,29,No,0,Active Employee
+EMP-2118,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,Bachelor,7869,3,Yes,3,3,3,No,0,Active Employee
+EMP-2119,38,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,High School,5330,4,No,2,2,10,No,0,Active Employee
+EMP-2120,49,46-55 (Senior),Female,Europe,Sales,Manager,Bachelor,2100,2,No,4,2,2,No,0,Active Employee
+EMP-2121,40,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Master,4132,1,No,3,2,9,No,0,Active Employee
+EMP-2122,36,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,6556,13,No,2,4,6,No,0,Active Employee
+EMP-2123,26,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,High School,2341,0,Yes,4,3,1,No,0,Active Employee
+EMP-2124,39,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Master,3821,9,No,3,3,9,Yes,1,Low Compensation / Pay
+EMP-2125,19,18-25 (Early Career),Female,North America,Research & Development,Manufacturing Director,Master,5236,0,Yes,4,3,18,Yes,1,Overtime & Burnout
+EMP-2126,32,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Master,5305,14,No,1,1,2,No,0,Active Employee
+EMP-2127,60,56+ (Veteran),Male,Europe,Sales,Manager,Doctorate,19999,24,No,4,3,29,No,0,Active Employee
+EMP-2128,31,26-35 (Mid-Early),Male,Latin America,Research & Development,Manufacturing Director,Master,18081,13,No,1,3,8,No,0,Active Employee
+EMP-2129,42,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,7141,4,No,4,4,4,No,0,Active Employee
+EMP-2130,22,18-25 (Early Career),Female,North America,Research & Development,Manufacturing Director,Bachelor,13213,4,No,3,3,29,No,0,Active Employee
+EMP-2131,29,26-35 (Mid-Early),Female,North America,Sales,Manager,Bachelor,8247,4,No,2,3,5,No,0,Active Employee
+EMP-2132,35,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Manager,Bachelor,13455,17,No,2,3,10,Yes,1,Manager / Team Conflict
+EMP-2133,40,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Associate,8234,9,No,4,3,1,No,0,Active Employee
+EMP-2134,30,26-35 (Mid-Early),Female,Europe,Research & Development,Healthcare Representative,Bachelor,8871,7,No,4,1,3,No,0,Active Employee
+EMP-2135,44,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,9036,1,No,1,3,10,No,0,Active Employee
+EMP-2136,39,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Bachelor,18761,7,No,4,3,3,No,0,Active Employee
+EMP-2137,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Manufacturing Director,Bachelor,2100,0,No,4,3,16,No,0,Active Employee
+EMP-2138,44,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,Master,7262,0,No,3,3,4,No,0,Active Employee
+EMP-2139,47,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,6400,6,Yes,4,2,25,Yes,1,Poor Work-Life Balance
+EMP-2140,33,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Bachelor,6683,0,No,1,3,15,No,0,Active Employee
+EMP-2141,42,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,High School,12125,13,Yes,4,3,5,No,0,Active Employee
+EMP-2142,36,36-45 (Mid-Senior),Male,North America,Human Resources,Manager,Bachelor,7887,3,No,3,3,6,No,0,Active Employee
+EMP-2143,26,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Associate,7957,1,Yes,4,3,14,No,0,Active Employee
+EMP-2144,44,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,Master,11489,11,Yes,4,3,1,No,0,Active Employee
+EMP-2145,51,46-55 (Senior),Male,North America,Research & Development,Healthcare Representative,High School,3225,3,Yes,2,1,2,Yes,1,Overtime & Burnout
+EMP-2146,39,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Bachelor,4347,10,No,1,1,18,No,0,Active Employee
+EMP-2147,34,26-35 (Mid-Early),Female,Europe,Sales,Manager,Associate,11801,5,No,4,2,4,No,0,Active Employee
+EMP-2148,35,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Bachelor,4182,0,No,2,3,7,Yes,1,Lack of Career Growth
+EMP-2149,35,26-35 (Mid-Early),Male,Latin America,Sales,Manager,Associate,12940,1,No,4,4,4,No,0,Active Employee
+EMP-2150,44,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Associate,11440,0,No,3,3,1,Yes,1,Lack of Career Growth
+EMP-2151,44,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Associate,10623,4,Yes,4,3,2,Yes,1,Relocation / Personal
+EMP-2152,46,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Representative,Associate,9037,5,No,3,3,13,No,0,Active Employee
+EMP-2153,19,18-25 (Early Career),Male,Europe,Research & Development,Research Director,High School,7974,1,Yes,3,1,9,Yes,1,Overtime & Burnout
+EMP-2154,31,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,5359,10,Yes,2,3,11,No,0,Active Employee
+EMP-2155,44,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Doctorate,16159,5,No,3,3,7,No,0,Active Employee
+EMP-2156,19,18-25 (Early Career),Female,Asia-Pacific,Sales,Manager,Master,5113,1,Yes,3,3,29,No,0,Active Employee
+EMP-2157,27,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Master,8633,1,No,2,3,8,No,0,Active Employee
+EMP-2158,32,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Master,6437,1,Yes,1,4,15,No,0,Active Employee
+EMP-2159,19,18-25 (Early Career),Female,North America,Research & Development,Research Scientist,Master,6021,1,Yes,3,1,9,No,0,Active Employee
+EMP-2160,27,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,High School,2830,1,No,1,4,6,No,0,Active Employee
+EMP-2161,50,46-55 (Senior),Male,Europe,Research & Development,Research Scientist,Bachelor,8268,2,No,3,2,8,Yes,1,Overtime & Burnout
+EMP-2162,43,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Executive,Master,6219,0,No,4,2,1,No,0,Active Employee
+EMP-2163,30,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,Bachelor,11918,0,No,1,4,1,No,0,Active Employee
+EMP-2164,25,18-25 (Early Career),Male,North America,Sales,Manager,Bachelor,6346,4,No,3,1,13,No,0,Active Employee
+EMP-2165,46,46-55 (Senior),Female,Europe,Research & Development,Laboratory Technician,Associate,15286,11,No,2,2,5,No,0,Active Employee
+EMP-2166,41,36-45 (Mid-Senior),Male,Latin America,Sales,Manager,High School,10542,0,Yes,2,3,1,Yes,1,Lack of Career Growth
+EMP-2167,30,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Associate,5031,12,No,3,4,10,Yes,1,Relocation / Personal
+EMP-2168,51,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Associate,2170,2,No,4,3,6,Yes,1,Lack of Career Growth
+EMP-2169,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Bachelor,11718,6,No,1,3,1,No,0,Active Employee
+EMP-2170,33,26-35 (Mid-Early),Male,Asia-Pacific,Human Resources,Manager,Bachelor,8094,8,No,3,3,25,Yes,1,Low Compensation / Pay
+EMP-2171,41,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,8917,1,Yes,4,3,3,No,0,Active Employee
+EMP-2172,43,36-45 (Mid-Senior),Female,Latin America,Sales,Manager,Bachelor,12419,17,No,2,1,9,No,0,Active Employee
+EMP-2173,34,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Associate,19875,3,Yes,1,3,29,Yes,1,Manager / Team Conflict
+EMP-2174,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Master,5366,16,No,2,3,1,No,0,Active Employee
+EMP-2175,52,46-55 (Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,8136,14,No,3,2,4,No,0,Active Employee
+EMP-2176,43,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,10786,12,No,2,3,11,No,0,Active Employee
+EMP-2177,36,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,7192,1,Yes,3,2,3,No,0,Active Employee
+EMP-2178,23,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Director,Master,5756,5,No,4,2,5,Yes,1,Manager / Team Conflict
+EMP-2179,36,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Associate,2100,1,No,3,3,11,No,0,Active Employee
+EMP-2180,33,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Associate,6268,7,No,4,4,2,No,0,Active Employee
+EMP-2181,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,Associate,8667,1,No,4,2,4,No,0,Active Employee
+EMP-2182,36,36-45 (Mid-Senior),Female,North America,Research & Development,Healthcare Representative,Associate,5364,2,Yes,3,3,4,Yes,1,Relocation / Personal
+EMP-2183,43,36-45 (Mid-Senior),Male,North America,Sales,Manager,Bachelor,2575,0,No,4,4,2,No,0,Active Employee
+EMP-2184,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Scientist,Bachelor,2100,3,Yes,2,3,29,Yes,1,Low Compensation / Pay
+EMP-2185,35,26-35 (Mid-Early),Male,Europe,Human Resources,Human Resources,High School,4866,6,No,3,2,3,No,0,Active Employee
+EMP-2186,50,46-55 (Senior),Male,Asia-Pacific,Human Resources,Manager,Bachelor,7902,10,No,3,2,21,Yes,1,Manager / Team Conflict
+EMP-2187,44,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,3315,2,No,1,3,1,Yes,1,Lack of Career Growth
+EMP-2188,35,26-35 (Mid-Early),Female,North America,Research & Development,Healthcare Representative,High School,6573,1,Yes,1,2,8,No,0,Active Employee
+EMP-2189,34,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,High School,7525,5,Yes,2,4,13,No,0,Active Employee
+EMP-2190,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Director,Master,8797,5,No,4,3,4,No,0,Active Employee
+EMP-2191,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,3426,3,No,4,3,11,No,0,Active Employee
+EMP-2192,25,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Healthcare Representative,Master,4732,7,Yes,2,3,7,No,0,Active Employee
+EMP-2193,40,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Doctorate,3401,3,Yes,3,3,2,No,0,Active Employee
+EMP-2194,28,26-35 (Mid-Early),Female,North America,Human Resources,Manager,Bachelor,6982,2,No,4,3,8,No,0,Active Employee
+EMP-2195,36,36-45 (Mid-Senior),Female,North America,Research & Development,Manufacturing Director,Bachelor,5870,6,No,1,1,16,No,0,Active Employee
+EMP-2196,20,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,8713,2,No,4,3,29,No,0,Active Employee
+EMP-2197,21,18-25 (Early Career),Male,Latin America,Research & Development,Manufacturing Director,Bachelor,5523,2,No,3,3,8,Yes,1,Relocation / Personal
+EMP-2198,38,36-45 (Mid-Senior),Male,Latin America,Research & Development,Healthcare Representative,Bachelor,14625,5,No,2,2,8,No,0,Active Employee
+EMP-2199,27,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,High School,13228,4,No,2,3,2,No,0,Active Employee
+EMP-2200,47,46-55 (Senior),Male,Asia-Pacific,Human Resources,Human Resources,Bachelor,15210,2,No,2,3,26,No,0,Active Employee
+EMP-2201,45,36-45 (Mid-Senior),Male,Asia-Pacific,Human Resources,Manager,High School,8252,17,No,4,3,9,No,0,Active Employee
+EMP-2202,33,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,11126,3,No,2,3,1,No,0,Active Employee
+EMP-2203,49,46-55 (Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,5577,1,No,4,3,11,No,0,Active Employee
+EMP-2204,45,36-45 (Mid-Senior),Male,Latin America,Research & Development,Research Scientist,Bachelor,7729,14,No,3,4,12,No,0,Active Employee
+EMP-2205,30,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Research Director,Master,11392,9,Yes,4,2,3,No,0,Active Employee
+EMP-2206,24,18-25 (Early Career),Male,Europe,Sales,Manager,Bachelor,14761,5,No,1,3,5,No,0,Active Employee
+EMP-2207,56,56+ (Veteran),Male,North America,Sales,Sales Representative,High School,8239,4,Yes,4,3,2,Yes,1,Relocation / Personal
+EMP-2208,39,36-45 (Mid-Senior),Male,North America,Research & Development,Manufacturing Director,Bachelor,9949,8,No,3,4,4,No,0,Active Employee
+EMP-2209,44,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,10742,2,Yes,3,2,1,No,0,Active Employee
+EMP-2210,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Scientist,Associate,5457,0,No,4,1,4,No,0,Active Employee
+EMP-2211,33,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,3004,9,No,3,2,3,Yes,1,Low Compensation / Pay
+EMP-2212,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Bachelor,4935,8,No,2,3,10,No,0,Active Employee
+EMP-2213,35,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Master,9966,0,No,2,3,7,No,0,Active Employee
+EMP-2214,47,46-55 (Senior),Female,Latin America,Research & Development,Research Scientist,Master,2685,5,No,4,3,12,No,0,Active Employee
+EMP-2215,30,26-35 (Mid-Early),Female,Europe,Sales,Sales Representative,Associate,5830,0,No,4,3,14,No,0,Active Employee
+EMP-2216,48,46-55 (Senior),Female,North America,Research & Development,Research Director,Bachelor,11953,3,No,2,2,11,Yes,1,Manager / Team Conflict
+EMP-2217,46,46-55 (Senior),Male,North America,Sales,Sales Representative,Bachelor,5769,4,No,1,4,10,No,0,Active Employee
+EMP-2218,34,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Associate,7927,0,No,1,3,3,No,0,Active Employee
+EMP-2219,32,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,9461,3,No,2,3,1,No,0,Active Employee
+EMP-2220,39,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,High School,6879,1,No,2,2,6,No,0,Active Employee
+EMP-2221,46,46-55 (Senior),Female,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,2659,1,No,3,3,3,Yes,1,Lack of Career Growth
+EMP-2222,56,56+ (Veteran),Male,Europe,Research & Development,Laboratory Technician,Bachelor,3788,1,No,1,1,4,Yes,1,Low Compensation / Pay
+EMP-2223,30,26-35 (Mid-Early),Female,Europe,Human Resources,Manager,Master,9953,6,No,1,3,10,No,0,Active Employee
+EMP-2224,24,18-25 (Early Career),Male,North America,Research & Development,Manufacturing Director,Bachelor,2100,6,No,3,3,7,No,0,Active Employee
+EMP-2225,41,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,High School,8567,3,Yes,3,2,19,Yes,1,Overtime & Burnout
+EMP-2226,58,56+ (Veteran),Female,Latin America,Research & Development,Research Scientist,Associate,9430,2,Yes,4,3,2,No,0,Active Employee
+EMP-2227,21,18-25 (Early Career),Female,North America,Sales,Sales Executive,High School,7618,1,No,1,3,6,No,0,Active Employee
+EMP-2228,41,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Bachelor,11135,0,Yes,3,3,14,No,0,Active Employee
+EMP-2229,39,36-45 (Mid-Senior),Female,Latin America,Sales,Sales Representative,Doctorate,2100,1,No,2,3,3,Yes,1,Low Compensation / Pay
+EMP-2230,46,46-55 (Senior),Male,Europe,Research & Development,Research Director,Master,11905,1,Yes,2,3,2,No,0,Active Employee
+EMP-2231,31,26-35 (Mid-Early),Male,Europe,Sales,Manager,Master,2291,3,No,1,3,18,No,0,Active Employee
+EMP-2232,49,46-55 (Senior),Female,Europe,Sales,Sales Executive,Associate,13967,1,Yes,4,4,8,No,0,Active Employee
+EMP-2233,32,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,High School,17603,9,No,3,3,7,No,0,Active Employee
+EMP-2234,46,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Doctorate,2100,8,No,3,3,4,Yes,1,Low Compensation / Pay
+EMP-2235,33,26-35 (Mid-Early),Male,Latin America,Sales,Manager,Bachelor,11328,11,No,2,3,8,Yes,1,Lack of Career Growth
+EMP-2236,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,19053,12,Yes,1,3,13,Yes,1,Manager / Team Conflict
+EMP-2237,42,36-45 (Mid-Senior),Female,Europe,Human Resources,Manager,Bachelor,3715,2,No,3,2,5,No,0,Active Employee
+EMP-2238,43,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Master,8765,4,No,3,3,11,No,0,Active Employee
+EMP-2239,60,56+ (Veteran),Female,Latin America,Research & Development,Research Scientist,Bachelor,8019,4,No,4,4,3,No,0,Active Employee
+EMP-2240,41,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Sales Executive,Associate,5786,4,No,3,3,21,No,0,Active Employee
+EMP-2241,31,26-35 (Mid-Early),Male,Europe,Research & Development,Research Director,Associate,12276,9,No,4,3,10,No,0,Active Employee
+EMP-2242,35,26-35 (Mid-Early),Male,Europe,Research & Development,Manufacturing Director,Bachelor,11063,3,Yes,3,3,8,No,0,Active Employee
+EMP-2243,54,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,7146,0,No,2,2,1,No,0,Active Employee
+EMP-2244,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Research Scientist,Master,9816,3,No,4,2,11,No,0,Active Employee
+EMP-2245,27,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Bachelor,16582,8,No,1,3,11,No,0,Active Employee
+EMP-2246,38,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,High School,4235,5,No,4,2,9,No,0,Active Employee
+EMP-2247,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Master,3787,0,No,3,4,4,No,0,Active Employee
+EMP-2248,33,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Associate,2100,3,No,3,3,4,Yes,1,Lack of Career Growth
+EMP-2249,43,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Manager,Associate,7963,3,No,4,4,13,No,0,Active Employee
+EMP-2250,44,36-45 (Mid-Senior),Female,North America,Sales,Sales Executive,Bachelor,11499,10,No,3,3,9,No,0,Active Employee
+EMP-2251,29,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Bachelor,6899,7,No,2,2,21,Yes,1,Manager / Team Conflict
+EMP-2252,31,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,9740,9,Yes,3,3,20,No,0,Active Employee
+EMP-2253,32,26-35 (Mid-Early),Male,Latin America,Sales,Sales Representative,Master,5462,6,No,1,1,2,No,0,Active Employee
+EMP-2254,28,26-35 (Mid-Early),Female,Europe,Research & Development,Manufacturing Director,Bachelor,11424,10,Yes,4,3,16,No,0,Active Employee
+EMP-2255,39,36-45 (Mid-Senior),Female,Latin America,Human Resources,Human Resources,Doctorate,5083,4,Yes,2,3,22,No,0,Active Employee
+EMP-2256,30,26-35 (Mid-Early),Female,Europe,Sales,Manager,Associate,4232,6,No,4,2,2,No,0,Active Employee
+EMP-2257,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Bachelor,9041,10,No,4,3,4,Yes,1,Lack of Career Growth
+EMP-2258,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,High School,5056,0,No,3,4,4,No,0,Active Employee
+EMP-2259,35,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,11651,3,No,4,3,24,No,0,Active Employee
+EMP-2260,50,46-55 (Senior),Male,Europe,Research & Development,Healthcare Representative,Master,15720,13,No,3,3,2,No,0,Active Employee
+EMP-2261,42,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Bachelor,12100,3,No,4,3,17,No,0,Active Employee
+EMP-2262,25,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,13237,1,No,1,2,3,No,0,Active Employee
+EMP-2263,29,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Master,9415,8,Yes,2,3,21,Yes,1,Manager / Team Conflict
+EMP-2264,29,26-35 (Mid-Early),Male,Latin America,Research & Development,Manufacturing Director,High School,2979,0,No,4,3,4,No,0,Active Employee
+EMP-2265,55,46-55 (Senior),Male,Latin America,Research & Development,Research Director,Master,5625,5,No,4,2,7,No,0,Active Employee
+EMP-2266,43,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Master,5073,1,No,1,3,18,No,0,Active Employee
+EMP-2267,32,26-35 (Mid-Early),Male,Europe,Research & Development,Healthcare Representative,High School,6979,2,Yes,3,3,8,No,0,Active Employee
+EMP-2268,28,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Associate,6953,10,No,3,2,4,No,0,Active Employee
+EMP-2269,35,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,6511,7,Yes,2,1,16,No,0,Active Employee
+EMP-2270,40,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Associate,11346,3,Yes,3,3,29,No,0,Active Employee
+EMP-2271,50,46-55 (Senior),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,12353,6,No,4,3,29,No,0,Active Employee
+EMP-2272,19,18-25 (Early Career),Female,Asia-Pacific,Human Resources,Human Resources,Bachelor,13270,1,No,4,3,11,No,0,Active Employee
+EMP-2273,20,18-25 (Early Career),Male,Europe,Research & Development,Manufacturing Director,Associate,5635,2,No,1,2,2,No,0,Active Employee
+EMP-2274,29,26-35 (Mid-Early),Male,North America,Research & Development,Research Director,High School,9118,10,No,4,3,5,Yes,1,Overtime & Burnout
+EMP-2275,27,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Associate,5924,0,No,2,1,19,No,0,Active Employee
+EMP-2276,40,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Bachelor,4839,0,No,3,4,5,No,0,Active Employee
+EMP-2277,43,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,14516,9,No,1,3,4,No,0,Active Employee
+EMP-2278,36,36-45 (Mid-Senior),Female,North America,Research & Development,Laboratory Technician,Associate,15609,3,Yes,2,3,12,Yes,1,Lack of Career Growth
+EMP-2279,31,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,16879,13,Yes,2,3,4,No,0,Active Employee
+EMP-2280,20,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,11959,1,No,4,3,6,Yes,1,Lack of Career Growth
+EMP-2281,25,18-25 (Early Career),Female,Europe,Research & Development,Healthcare Representative,Bachelor,10111,3,No,2,3,8,No,0,Active Employee
+EMP-2282,33,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,High School,13033,0,No,1,2,15,Yes,1,Lack of Career Growth
+EMP-2283,50,46-55 (Senior),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,2100,1,No,1,1,9,Yes,1,Lack of Career Growth
+EMP-2284,44,36-45 (Mid-Senior),Male,Europe,Sales,Manager,Master,5675,6,Yes,4,2,29,Yes,1,Overtime & Burnout
+EMP-2285,27,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Bachelor,10072,2,No,3,3,10,No,0,Active Employee
+EMP-2286,30,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Associate,3746,10,No,3,2,23,Yes,1,Lack of Career Growth
+EMP-2287,30,26-35 (Mid-Early),Female,North America,Human Resources,Manager,High School,4742,11,No,2,2,1,No,0,Active Employee
+EMP-2288,47,46-55 (Senior),Female,Europe,Research & Development,Research Scientist,Bachelor,6851,9,Yes,4,3,19,No,0,Active Employee
+EMP-2289,27,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,Master,11424,9,Yes,4,3,11,Yes,1,Lack of Career Growth
+EMP-2290,19,18-25 (Early Career),Male,Europe,Research & Development,Laboratory Technician,Bachelor,8749,0,No,3,4,4,No,0,Active Employee
+EMP-2291,28,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,13748,7,Yes,4,3,3,No,0,Active Employee
+EMP-2292,52,46-55 (Senior),Male,Europe,Human Resources,Manager,Master,2100,4,No,4,2,3,Yes,1,Low Compensation / Pay
+EMP-2293,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,Master,7355,5,No,2,4,4,No,0,Active Employee
+EMP-2294,36,36-45 (Mid-Senior),Female,Europe,Research & Development,Research Director,Bachelor,3350,0,No,2,3,4,No,0,Active Employee
+EMP-2295,31,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Bachelor,5103,8,No,4,3,4,No,0,Active Employee
+EMP-2296,19,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Research Scientist,Bachelor,15545,1,Yes,2,4,1,No,0,Active Employee
+EMP-2297,39,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Manager,Bachelor,5377,0,No,3,4,13,No,0,Active Employee
+EMP-2298,35,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Bachelor,10369,10,Yes,4,4,22,No,0,Active Employee
+EMP-2299,26,26-35 (Mid-Early),Male,Europe,Sales,Sales Executive,Bachelor,16595,8,No,2,3,2,No,0,Active Employee
+EMP-2300,26,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Bachelor,2100,3,No,1,3,1,No,0,Active Employee
+EMP-2301,45,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Master,17150,5,No,4,3,14,No,0,Active Employee
+EMP-2302,28,26-35 (Mid-Early),Female,Europe,Human Resources,Human Resources,Master,7760,5,Yes,4,3,12,No,0,Active Employee
+EMP-2303,49,46-55 (Senior),Male,Europe,Sales,Manager,Master,2100,1,Yes,4,3,2,Yes,1,Lack of Career Growth
+EMP-2304,30,26-35 (Mid-Early),Female,North America,Sales,Manager,Associate,11193,8,No,4,3,10,No,0,Active Employee
+EMP-2305,29,26-35 (Mid-Early),Male,North America,Sales,Sales Executive,Bachelor,16300,11,Yes,1,3,27,No,0,Active Employee
+EMP-2306,55,46-55 (Senior),Female,Europe,Research & Development,Research Scientist,Master,11479,4,No,3,3,6,Yes,1,Low Compensation / Pay
+EMP-2307,26,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,7862,1,Yes,4,1,1,No,0,Active Employee
+EMP-2308,33,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,High School,13654,15,Yes,4,3,6,No,0,Active Employee
+EMP-2309,46,46-55 (Senior),Male,Asia-Pacific,Human Resources,Human Resources,Master,9389,7,No,4,3,19,No,0,Active Employee
+EMP-2310,24,18-25 (Early Career),Male,North America,Research & Development,Manufacturing Director,Master,12063,6,Yes,3,4,2,No,0,Active Employee
+EMP-2311,41,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,High School,7099,5,Yes,4,3,19,No,0,Active Employee
+EMP-2312,35,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Bachelor,10217,5,Yes,2,4,3,No,0,Active Employee
+EMP-2313,25,18-25 (Early Career),Male,North America,Research & Development,Healthcare Representative,Bachelor,4033,7,No,1,3,13,No,0,Active Employee
+EMP-2314,33,26-35 (Mid-Early),Male,Europe,Research & Development,Research Scientist,Associate,17900,4,No,3,3,6,No,0,Active Employee
+EMP-2315,45,36-45 (Mid-Senior),Male,North America,Research & Development,Research Scientist,High School,17843,27,Yes,1,3,13,Yes,1,Lack of Career Growth
+EMP-2316,43,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Associate,14837,6,No,2,3,2,No,0,Active Employee
+EMP-2317,35,26-35 (Mid-Early),Female,North America,Research & Development,Manufacturing Director,Associate,4370,5,No,2,3,4,No,0,Active Employee
+EMP-2318,31,26-35 (Mid-Early),Female,Europe,Sales,Sales Executive,Associate,5793,2,No,3,3,12,No,0,Active Employee
+EMP-2319,35,26-35 (Mid-Early),Male,Europe,Research & Development,Healthcare Representative,Associate,9904,6,Yes,3,3,8,Yes,1,Low Compensation / Pay
+EMP-2320,43,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,2334,6,No,2,3,3,No,0,Active Employee
+EMP-2321,35,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Master,9478,3,Yes,4,3,3,No,0,Active Employee
+EMP-2322,48,46-55 (Senior),Female,Europe,Research & Development,Research Director,Master,2100,0,Yes,3,3,19,No,0,Active Employee
+EMP-2323,29,26-35 (Mid-Early),Female,Europe,Research & Development,Laboratory Technician,Bachelor,8619,7,No,3,4,2,No,0,Active Employee
+EMP-2324,38,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,12965,7,No,3,2,1,Yes,1,Low Compensation / Pay
+EMP-2325,21,18-25 (Early Career),Female,Europe,Research & Development,Healthcare Representative,Bachelor,4833,3,Yes,3,3,7,No,0,Active Employee
+EMP-2326,43,36-45 (Mid-Senior),Male,North America,Sales,Manager,Master,7755,3,No,4,3,9,No,0,Active Employee
+EMP-2327,35,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,Bachelor,10718,4,Yes,1,3,23,Yes,1,Lack of Career Growth
+EMP-2328,30,26-35 (Mid-Early),Male,Europe,Research & Development,Healthcare Representative,Bachelor,12213,6,Yes,3,2,16,No,0,Active Employee
+EMP-2329,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,17362,6,No,3,3,5,No,0,Active Employee
+EMP-2330,48,46-55 (Senior),Female,Latin America,Research & Development,Research Scientist,Bachelor,10619,7,No,4,2,4,Yes,1,Lack of Career Growth
+EMP-2331,49,46-55 (Senior),Female,North America,Research & Development,Research Scientist,Bachelor,8335,3,Yes,1,3,1,No,0,Active Employee
+EMP-2332,49,46-55 (Senior),Male,North America,Research & Development,Research Scientist,Associate,8119,8,Yes,4,3,6,No,0,Active Employee
+EMP-2333,21,18-25 (Early Career),Female,North America,Sales,Manager,Master,12807,3,No,2,2,9,No,0,Active Employee
+EMP-2334,35,26-35 (Mid-Early),Female,Europe,Research & Development,Research Director,Bachelor,8665,0,No,3,3,7,No,0,Active Employee
+EMP-2335,34,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,9845,2,No,3,4,17,No,0,Active Employee
+EMP-2336,50,46-55 (Senior),Male,Europe,Sales,Sales Representative,Master,17011,19,No,4,3,10,No,0,Active Employee
+EMP-2337,41,36-45 (Mid-Senior),Female,North America,Sales,Manager,Associate,10314,0,No,1,3,16,No,0,Active Employee
+EMP-2338,20,18-25 (Early Career),Male,Asia-Pacific,Research & Development,Research Director,High School,2100,2,No,4,3,13,Yes,1,Lack of Career Growth
+EMP-2339,30,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Scientist,Master,13612,0,Yes,4,4,6,No,0,Active Employee
+EMP-2340,35,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Scientist,Associate,12919,3,Yes,4,3,2,No,0,Active Employee
+EMP-2341,27,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Bachelor,9591,6,Yes,2,3,2,No,0,Active Employee
+EMP-2342,36,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,14298,12,No,1,3,10,Yes,1,Manager / Team Conflict
+EMP-2343,36,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,8298,3,No,3,3,13,No,0,Active Employee
+EMP-2344,25,18-25 (Early Career),Female,Asia-Pacific,Sales,Sales Representative,Associate,2100,0,No,4,3,9,No,0,Active Employee
+EMP-2345,28,26-35 (Mid-Early),Female,Latin America,Sales,Sales Executive,High School,3914,0,No,4,3,13,No,0,Active Employee
+EMP-2346,48,46-55 (Senior),Male,Europe,Research & Development,Laboratory Technician,High School,2100,3,No,3,3,16,No,0,Active Employee
+EMP-2347,31,26-35 (Mid-Early),Male,North America,Sales,Manager,Master,5426,1,No,2,3,3,No,0,Active Employee
+EMP-2348,43,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Research Director,Master,13455,6,No,4,1,4,No,0,Active Employee
+EMP-2349,29,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,Bachelor,6499,7,No,3,1,1,No,0,Active Employee
+EMP-2350,35,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,3761,2,Yes,2,2,15,No,0,Active Employee
+EMP-2351,28,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,11679,2,No,2,1,1,Yes,1,Manager / Team Conflict
+EMP-2352,32,26-35 (Mid-Early),Male,North America,Research & Development,Healthcare Representative,Bachelor,5857,4,No,1,2,4,No,0,Active Employee
+EMP-2353,50,46-55 (Senior),Female,North America,Research & Development,Research Director,Bachelor,7524,0,No,1,3,9,No,0,Active Employee
+EMP-2354,33,26-35 (Mid-Early),Female,North America,Sales,Manager,Master,6341,1,Yes,3,3,8,Yes,1,Relocation / Personal
+EMP-2355,19,18-25 (Early Career),Male,Latin America,Sales,Sales Representative,Master,3419,1,Yes,4,2,13,No,0,Active Employee
+EMP-2356,34,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Master,7211,4,No,2,3,4,Yes,1,Lack of Career Growth
+EMP-2357,32,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Master,4260,1,Yes,2,3,2,Yes,1,Lack of Career Growth
+EMP-2358,19,18-25 (Early Career),Female,North America,Sales,Manager,Master,2100,1,No,3,3,6,No,0,Active Employee
+EMP-2359,42,36-45 (Mid-Senior),Male,North America,Sales,Manager,Associate,10940,0,No,3,3,10,No,0,Active Employee
+EMP-2360,29,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Associate,9164,11,No,2,3,10,No,0,Active Employee
+EMP-2361,40,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Master,7087,4,Yes,3,2,10,No,0,Active Employee
+EMP-2362,45,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Master,10693,1,No,1,3,5,No,0,Active Employee
+EMP-2363,28,26-35 (Mid-Early),Male,North America,Sales,Sales Representative,Master,10169,5,No,2,3,1,No,0,Active Employee
+EMP-2364,36,36-45 (Mid-Senior),Female,Latin America,Research & Development,Manufacturing Director,Master,13273,18,No,1,3,11,No,0,Active Employee
+EMP-2365,39,36-45 (Mid-Senior),Male,Europe,Research & Development,Research Director,Master,4862,1,No,3,2,5,No,0,Active Employee
+EMP-2366,26,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Laboratory Technician,Associate,8261,8,Yes,2,3,2,No,0,Active Employee
+EMP-2367,42,36-45 (Mid-Senior),Male,Europe,Research & Development,Healthcare Representative,Master,12160,7,No,2,3,18,No,0,Active Employee
+EMP-2368,39,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Bachelor,12371,1,No,4,3,6,No,0,Active Employee
+EMP-2369,48,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Doctorate,18979,13,No,3,3,2,No,0,Active Employee
+EMP-2370,29,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,High School,4800,3,No,4,3,3,No,0,Active Employee
+EMP-2371,39,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,6628,1,No,4,3,15,No,0,Active Employee
+EMP-2372,30,26-35 (Mid-Early),Male,North America,Human Resources,Human Resources,Bachelor,2894,4,No,2,4,3,Yes,1,Low Compensation / Pay
+EMP-2373,34,26-35 (Mid-Early),Female,Latin America,Sales,Sales Executive,Associate,6201,12,No,4,2,4,No,0,Active Employee
+EMP-2374,38,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,High School,6081,0,Yes,2,3,1,No,0,Active Employee
+EMP-2375,52,46-55 (Senior),Female,North America,Sales,Manager,Master,12148,6,Yes,2,2,20,No,0,Active Employee
+EMP-2376,33,26-35 (Mid-Early),Male,Europe,Sales,Sales Representative,Master,3070,1,No,4,3,2,No,0,Active Employee
+EMP-2377,32,26-35 (Mid-Early),Male,North America,Research & Development,Laboratory Technician,Associate,8171,3,No,1,3,29,No,0,Active Employee
+EMP-2378,28,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Manager,High School,3426,6,No,3,3,2,No,0,Active Employee
+EMP-2379,26,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,13171,8,Yes,4,3,4,No,0,Active Employee
+EMP-2380,35,26-35 (Mid-Early),Female,Europe,Research & Development,Manufacturing Director,Master,10891,16,No,4,3,4,No,0,Active Employee
+EMP-2381,38,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,High School,16540,3,No,4,1,5,No,0,Active Employee
+EMP-2382,43,36-45 (Mid-Senior),Female,North America,Sales,Manager,Master,12422,9,No,4,2,26,No,0,Active Employee
+EMP-2383,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Master,3020,12,No,2,3,3,No,0,Active Employee
+EMP-2384,32,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,8538,0,Yes,1,3,2,No,0,Active Employee
+EMP-2385,38,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,19037,12,No,2,3,5,No,0,Active Employee
+EMP-2386,47,46-55 (Senior),Male,Europe,Research & Development,Research Director,Master,3537,0,No,1,1,5,No,0,Active Employee
+EMP-2387,35,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Master,9926,12,No,4,3,20,No,0,Active Employee
+EMP-2388,19,18-25 (Early Career),Female,North America,Research & Development,Research Director,Doctorate,6672,0,No,1,3,2,No,0,Active Employee
+EMP-2389,29,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Scientist,Bachelor,10660,9,Yes,4,3,13,Yes,1,Lack of Career Growth
+EMP-2390,31,26-35 (Mid-Early),Female,North America,Research & Development,Research Director,Master,6495,13,No,1,3,6,No,0,Active Employee
+EMP-2391,41,36-45 (Mid-Senior),Female,Europe,Research & Development,Laboratory Technician,Associate,13800,17,No,3,3,14,No,0,Active Employee
+EMP-2392,31,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Bachelor,3290,0,Yes,1,3,9,No,0,Active Employee
+EMP-2393,40,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,High School,8379,4,Yes,2,2,3,Yes,1,Poor Work-Life Balance
+EMP-2394,46,46-55 (Senior),Female,Asia-Pacific,Research & Development,Healthcare Representative,Master,17508,13,No,4,3,3,No,0,Active Employee
+EMP-2395,32,26-35 (Mid-Early),Female,North America,Research & Development,Research Scientist,High School,4252,1,No,1,3,8,No,0,Active Employee
+EMP-2396,41,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,3198,8,Yes,4,3,1,No,0,Active Employee
+EMP-2397,31,26-35 (Mid-Early),Female,Asia-Pacific,Human Resources,Human Resources,High School,4692,3,Yes,2,3,1,No,0,Active Employee
+EMP-2398,48,46-55 (Senior),Male,Europe,Sales,Manager,Bachelor,16823,15,No,2,3,2,No,0,Active Employee
+EMP-2399,60,56+ (Veteran),Male,Europe,Research & Development,Laboratory Technician,Bachelor,9241,3,No,4,3,7,No,0,Active Employee
+EMP-2400,48,46-55 (Senior),Female,North America,Research & Development,Research Scientist,Bachelor,5822,1,No,3,4,10,No,0,Active Employee
+EMP-2401,29,26-35 (Mid-Early),Male,North America,Research & Development,Manufacturing Director,Master,7707,5,No,3,2,9,No,0,Active Employee
+EMP-2402,43,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Master,6185,1,No,4,4,1,No,0,Active Employee
+EMP-2403,37,36-45 (Mid-Senior),Female,Europe,Sales,Sales Executive,Associate,8414,6,No,1,2,6,Yes,1,Lack of Career Growth
+EMP-2404,48,46-55 (Senior),Male,Latin America,Research & Development,Laboratory Technician,Master,7377,6,Yes,3,2,5,Yes,1,Overtime & Burnout
+EMP-2405,39,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Associate,4276,1,No,3,3,3,No,0,Active Employee
+EMP-2406,48,46-55 (Senior),Female,North America,Research & Development,Laboratory Technician,Associate,13061,3,Yes,3,1,21,No,0,Active Employee
+EMP-2407,41,36-45 (Mid-Senior),Female,Asia-Pacific,Sales,Manager,Bachelor,12999,5,No,1,3,2,No,0,Active Employee
+EMP-2408,40,36-45 (Mid-Senior),Female,North America,Research & Development,Research Director,Bachelor,4035,0,Yes,2,1,3,Yes,1,Overtime & Burnout
+EMP-2409,36,36-45 (Mid-Senior),Female,Latin America,Research & Development,Research Director,High School,7446,4,No,2,3,27,No,0,Active Employee
+EMP-2410,51,46-55 (Senior),Male,North America,Sales,Manager,Master,3273,0,No,2,2,7,No,0,Active Employee
+EMP-2411,21,18-25 (Early Career),Male,Europe,Research & Development,Healthcare Representative,High School,3993,3,No,3,4,11,Yes,1,Low Compensation / Pay
+EMP-2412,35,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Representative,Associate,10397,0,Yes,3,2,2,No,0,Active Employee
+EMP-2413,19,18-25 (Early Career),Female,Latin America,Research & Development,Manufacturing Director,Bachelor,5593,1,No,1,4,6,No,0,Active Employee
+EMP-2414,32,26-35 (Mid-Early),Male,Asia-Pacific,Sales,Sales Executive,High School,13876,14,Yes,2,2,4,No,0,Active Employee
+EMP-2415,21,18-25 (Early Career),Male,Asia-Pacific,Human Resources,Manager,Associate,11575,2,Yes,4,3,7,No,0,Active Employee
+EMP-2416,47,46-55 (Senior),Female,Europe,Research & Development,Manufacturing Director,Bachelor,2947,0,Yes,4,3,11,No,0,Active Employee
+EMP-2417,39,36-45 (Mid-Senior),Male,Latin America,Sales,Sales Executive,Associate,8442,6,No,3,3,9,No,0,Active Employee
+EMP-2418,43,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,6842,0,No,3,4,8,No,0,Active Employee
+EMP-2419,55,46-55 (Senior),Female,Asia-Pacific,Sales,Sales Representative,Associate,9922,6,Yes,1,3,1,No,0,Active Employee
+EMP-2420,31,26-35 (Mid-Early),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,10314,13,Yes,3,2,5,No,0,Active Employee
+EMP-2421,24,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Manufacturing Director,Master,2100,6,Yes,3,3,7,No,0,Active Employee
+EMP-2422,32,26-35 (Mid-Early),Male,North America,Sales,Manager,Associate,2382,0,No,4,1,6,No,0,Active Employee
+EMP-2423,52,46-55 (Senior),Male,North America,Human Resources,Human Resources,Bachelor,9255,3,No,3,3,4,No,0,Active Employee
+EMP-2424,37,36-45 (Mid-Senior),Male,North America,Research & Development,Research Director,Associate,3993,8,No,1,3,8,No,0,Active Employee
+EMP-2425,56,56+ (Veteran),Female,North America,Research & Development,Healthcare Representative,Doctorate,13355,12,Yes,4,3,15,No,0,Active Employee
+EMP-2426,45,36-45 (Mid-Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,High School,7896,6,No,3,3,7,No,0,Active Employee
+EMP-2427,43,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,19999,25,Yes,2,3,6,No,0,Active Employee
+EMP-2428,41,36-45 (Mid-Senior),Male,Europe,Research & Development,Laboratory Technician,Bachelor,8950,8,No,3,2,19,No,0,Active Employee
+EMP-2429,36,36-45 (Mid-Senior),Male,Asia-Pacific,Sales,Sales Representative,Bachelor,5310,11,No,4,4,3,No,0,Active Employee
+EMP-2430,38,36-45 (Mid-Senior),Female,North America,Research & Development,Healthcare Representative,Bachelor,10549,1,No,3,4,1,No,0,Active Employee
+EMP-2431,27,26-35 (Mid-Early),Male,Asia-Pacific,Human Resources,Manager,High School,9382,6,No,4,3,7,Yes,1,Lack of Career Growth
+EMP-2432,49,46-55 (Senior),Male,North America,Sales,Sales Representative,Associate,7618,3,No,1,3,9,No,0,Active Employee
+EMP-2433,28,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Master,7068,10,Yes,4,2,4,No,0,Active Employee
+EMP-2434,45,36-45 (Mid-Senior),Male,North America,Sales,Sales Executive,Bachelor,17984,20,Yes,4,3,1,No,0,Active Employee
+EMP-2435,50,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Associate,10097,8,No,1,4,8,No,0,Active Employee
+EMP-2436,26,26-35 (Mid-Early),Female,Asia-Pacific,Sales,Sales Executive,Master,4423,8,No,4,3,1,Yes,1,Low Compensation / Pay
+EMP-2437,52,46-55 (Senior),Female,Europe,Research & Development,Research Director,Associate,9216,1,No,3,3,8,Yes,1,Overtime & Burnout
+EMP-2438,60,56+ (Veteran),Male,North America,Research & Development,Research Director,Associate,5976,9,No,4,3,3,No,0,Active Employee
+EMP-2439,31,26-35 (Mid-Early),Male,North America,Research & Development,Research Scientist,Master,2100,3,Yes,4,3,7,No,0,Active Employee
+EMP-2440,43,36-45 (Mid-Senior),Male,North America,Research & Development,Healthcare Representative,Associate,6694,2,No,3,3,5,No,0,Active Employee
+EMP-2441,28,26-35 (Mid-Early),Female,Latin America,Research & Development,Research Scientist,Bachelor,13096,4,No,4,3,3,No,0,Active Employee
+EMP-2442,33,26-35 (Mid-Early),Male,Latin America,Research & Development,Research Scientist,High School,3116,1,Yes,2,3,4,Yes,1,Low Compensation / Pay
+EMP-2443,39,36-45 (Mid-Senior),Male,North America,Human Resources,Human Resources,Bachelor,5256,10,No,3,4,8,No,0,Active Employee
+EMP-2444,28,26-35 (Mid-Early),Male,Europe,Research & Development,Laboratory Technician,Bachelor,9510,3,No,1,3,20,No,0,Active Employee
+EMP-2445,47,46-55 (Senior),Female,North America,Sales,Sales Representative,High School,11677,1,No,4,3,5,No,0,Active Employee
+EMP-2446,43,36-45 (Mid-Senior),Female,Europe,Sales,Sales Executive,High School,9579,0,No,3,3,1,Yes,1,Low Compensation / Pay
+EMP-2447,28,26-35 (Mid-Early),Male,Latin America,Research & Development,Laboratory Technician,Doctorate,7551,1,No,3,3,13,No,0,Active Employee
+EMP-2448,33,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Research Director,Bachelor,12274,15,No,3,3,20,No,0,Active Employee
+EMP-2449,49,46-55 (Senior),Male,Asia-Pacific,Research & Development,Manufacturing Director,Bachelor,4462,4,No,4,3,14,Yes,1,Low Compensation / Pay
+EMP-2450,36,36-45 (Mid-Senior),Female,North America,Research & Development,Research Scientist,Bachelor,14121,0,No,4,4,8,No,0,Active Employee
+EMP-2451,35,26-35 (Mid-Early),Male,North America,Sales,Manager,Doctorate,5474,3,No,4,2,1,No,0,Active Employee
+EMP-2452,34,26-35 (Mid-Early),Female,North America,Sales,Sales Executive,Bachelor,10006,0,Yes,1,3,13,Yes,1,Manager / Team Conflict
+EMP-2453,35,26-35 (Mid-Early),Female,North America,Research & Development,Laboratory Technician,Associate,2717,4,No,3,2,23,No,0,Active Employee
+EMP-2454,37,36-45 (Mid-Senior),Male,North America,Sales,Sales Representative,Bachelor,10562,1,Yes,3,2,3,No,0,Active Employee
+EMP-2455,35,26-35 (Mid-Early),Female,Europe,Research & Development,Manufacturing Director,Bachelor,12579,7,No,3,4,9,No,0,Active Employee
+EMP-2456,36,36-45 (Mid-Senior),Female,Asia-Pacific,Research & Development,Manufacturing Director,High School,11082,0,No,3,3,6,No,0,Active Employee
+EMP-2457,47,46-55 (Senior),Male,Asia-Pacific,Research & Development,Laboratory Technician,Associate,12794,3,No,3,1,28,No,0,Active Employee
+EMP-2458,46,46-55 (Senior),Female,Europe,Research & Development,Research Scientist,Doctorate,10706,18,Yes,4,4,5,No,0,Active Employee
+EMP-2459,19,18-25 (Early Career),Female,Asia-Pacific,Research & Development,Laboratory Technician,Doctorate,5086,1,No,3,2,8,No,0,Active Employee
+EMP-2460,24,18-25 (Early Career),Male,Europe,Research & Development,Laboratory Technician,Bachelor,2100,4,No,2,3,18,Yes,1,Lack of Career Growth
+EMP-2461,30,26-35 (Mid-Early),Male,Asia-Pacific,Research & Development,Healthcare Representative,Bachelor,9506,2,No,3,3,3,No,0,Active Employee
+EMP-2462,39,36-45 (Mid-Senior),Female,Europe,Research & Development,Healthcare Representative,Master,16619,21,No,4,2,1,No,0,Active Employee
+EMP-2463,27,26-35 (Mid-Early),Male,Europe,Human Resources,Manager,Bachelor,2100,2,No,2,3,6,Yes,1,Low Compensation / Pay
+EMP-2464,38,36-45 (Mid-Senior),Male,North America,Research & Development,Laboratory Technician,Bachelor,14965,2,No,1,3,3,Yes,1,Lack of Career Growth
+EMP-2465,35,26-35 (Mid-Early),Female,Europe,Research & Development,Research Scientist,Associate,10750,1,No,3,3,13,No,0,Active Employee
+EMP-2466,59,56+ (Veteran),Male,North America,Research & Development,Research Director,Master,7092,6,Yes,3,3,2,No,0,Active Employee
+EMP-2467,29,26-35 (Mid-Early),Female,North America,Sales,Manager,Associate,8760,2,No,1,3,21,No,0,Active Employee
+EMP-2468,38,36-45 (Mid-Senior),Male,Latin America,Research & Development,Manufacturing Director,Master,3596,8,No,4,2,1,No,0,Active Employee
+EMP-2469,50,46-55 (Senior),Male,North America,Research & Development,Manufacturing Director,Associate,7670,5,No,4,3,13,No,0,Active Employee
+EMP-2470,44,36-45 (Mid-Senior),Male,Europe,Research & Development,Manufacturing Director,Master,10733,20,No,4,4,3,No,0,Active Employee
